@@ -1,0 +1,106 @@
+//		switch( SetAngleIndex )
+//    	{
+//			case 0 :
+//				switch( rdoStageAngle->ItemIndex )
+//				{
+//					case 0 :
+//					break;
+//
+//					case 1 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 90 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 90 Offset"]["Y"]);
+//					break;
+//
+//					case 2 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 180 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 180 Offset"]["Y"]);
+//					break;
+//
+//					case 3 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 270 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 270 Offset"]["Y"]);
+//					break;
+//				}
+//			break;
+//
+//			case 1 :
+//				posx = posx - StrToFloat(EtcData->Value["Angle 90 Offset"]["X"]);
+//				posy = posy - StrToFloat(EtcData->Value["Angle 90 Offset"]["Y"]);
+//				switch( rdoStageAngle->ItemIndex )
+//				{
+//					case 0 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//					break;
+//
+//					case 1 :
+//					break;
+//
+//					case 2 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 180 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 180 Offset"]["Y"]);
+//					break;
+//
+//					case 3 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 270 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 180 Offset"]["Y"]);
+//					break;
+//				}
+//			break;
+//
+//			case 2 :
+//				posx = posx - StrToFloat(EtcData->Value["Angle 180 Offset"]["X"]);
+//				posy = posy - StrToFloat(EtcData->Value["Angle 180 Offset"]["Y"]);
+//				switch( rdoStageAngle->ItemIndex )
+//				{
+//					case 0 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//					break;
+//
+//					case 1 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 90 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 90 Offset"]["Y"]);
+//					break;
+//
+//					case 2 :
+//					break;
+//
+//					case 3 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 270 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 270 Offset"]["Y"]);
+//					break;
+//				}
+//			break;
+//
+//			case 3 :
+//				posx = posx - StrToFloat(EtcData->Value["Angle 270 Offset"]["X"]);
+//				posy = posy - StrToFloat(EtcData->Value["Angle 270 Offset"]["Y"]);
+//				switch( rdoStageAngle->ItemIndex )
+//				{
+//					case 0 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//					break;
+//
+//					case 1 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 90 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 90 Offset"]["Y"]);
+//					break;
+//
+//					case 2 :
+//						rot(&nx, &ny, posx, posy, 0, 0, BufferAngle * PI / 180 );
+//						nx = nx + StrToFloat(EtcData->Value["Angle 180 Offset"]["X"]);
+//						ny = ny + StrToFloat(EtcData->Value["Angle 180 Offset"]["Y"]);
+//					break;
+//
+//					case 3 :
+//					break;
+//				}
+//			break;
+//		}

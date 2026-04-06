@@ -1,0 +1,102 @@
+object FrmMotorControl8Axis: TFrmMotorControl8Axis
+  Left = 0
+  Top = 0
+  Width = 651
+  Height = 593
+  AutoScroll = True
+  Caption = 'FrmMotorControl8Axis'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  OnClose = FormClose
+  OnMouseWheelDown = FormMouseWheelDown
+  OnMouseWheelUp = FormMouseWheelUp
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object pnlTopMenu: TPanel
+    Left = 0
+    Top = 0
+    Width = 643
+    Height = 41
+    Align = alTop
+    TabOrder = 0
+    ExplicitWidth = 618
+    object sbtnAllStop: TSpeedButton
+      Left = 165
+      Top = 1
+      Width = 180
+      Height = 39
+      Align = alLeft
+      Caption = 'All Stop'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clRed
+      Font.Height = -16
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      OnClick = sbtnAllStopClick
+    end
+    object sbtnTwoAxis: TSpeedButton
+      Left = 345
+      Top = 1
+      Width = 158
+      Height = 39
+      Align = alLeft
+      Caption = 'Two Axis Control'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      OnClick = sbtnTwoAxisClick
+      ExplicitTop = -4
+    end
+    object sbtnOpen: TSpeedButton
+      Left = 1
+      Top = 1
+      Width = 82
+      Height = 39
+      Align = alLeft
+      Caption = 'Open'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      OnClick = sbtnOpenClick
+    end
+    object sbtnSet: TSpeedButton
+      Left = 83
+      Top = 1
+      Width = 82
+      Height = 39
+      Align = alLeft
+      Caption = 'Setting'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      OnClick = sbtnSetClick
+      ExplicitLeft = 121
+      ExplicitTop = 2
+    end
+  end
+  object pnlMotorBack: TPanel
+    Left = 0
+    Top = 41
+    Width = 643
+    Height = 520
+    Align = alTop
+    TabOrder = 1
+    ExplicitWidth = 618
+  end
+end

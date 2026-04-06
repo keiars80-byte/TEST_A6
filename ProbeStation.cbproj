@@ -1,0 +1,1482 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{F623F8EA-0F21-4102-BFC5-83AA0C7285CE}</ProjectGuid>
+        <ProjectVersion>14.4</ProjectVersion>
+        <FrameworkType>VCL</FrameworkType>
+        <AppType>Application</AppType>
+        <MainSource>ProbeStation.cpp</MainSource>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Debug</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1</TargetedPlatforms>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Base)'=='true') or '$(Base_Win64)'!=''">
+        <Base_Win64>true</Base_Win64>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win64)'!=''">
+        <Cfg_1_Win64>true</Cfg_1_Win64>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win32)'!=''">
+        <Cfg_2_Win32>true</Cfg_2_Win32>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win64)'!=''">
+        <Cfg_2_Win64>true</Cfg_2_Win64>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <BCC_wpnf>false</BCC_wpnf>
+        <Multithreaded>true</Multithreaded>
+        <DCC_Namespace>System;Xml;Data;Datasnap;Web;Soap;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;$(DCC_Namespace)</DCC_Namespace>
+        <IncludePath>Base\Comp\;Library\pugixml\pugixml-1.8\;Library\pugixml\;Base\HWEngine\Motor8Axis\;Base\HWEngine\CK3M\;Base\PinBlob\;Base\FDC\;Base\MCC\;Base\Interlock\;Communication\Utility\;Base\UtilityData\;Communication\Tester_LAN\;Communication\FTP\;Communication\CIM\;Base\Simulation\;Base\DCMotor\;Base\HWEngine\Linear\Include\;Base\HWEngine\Linear\;UI\IO\;Library\tinyxml\;Base\Language\;Communication\RS_Comm\Device\;Communication\RS_Comm\Drivers\TMS\;Communication\RS_Comm\Drivers\;Communication\RS_Comm\;Base\Device\;Library\gl\;Library\CPort40\;UI\PPIDV2\;UI\;Library\TCPIPModule\;AutoRun\;Base\HWEngine\;Base\HWEngine\Motor\;Base\HWEngine\IO\;Data\;Communication\GPIB\;Base\Scheduler\;Library\Log\;Base\Log\;Base\;$(IncludePath)</IncludePath>
+        <_TCHARMapping>wchar_t</_TCHARMapping>
+        <AllPackageLibs>rtl.lib;vcl.lib;bcbsmp.lib;vclx.lib;vclimg.lib;tmsdxe3.lib;adortl.lib;dbrtl.lib;bdertl.lib;xmlrtl.lib;vclactnband.lib;vcldb.lib;VclSmp.lib;ibxpress.lib;FmxTeeUI.lib;FMXTee.lib;fmx.lib;IndySystem.lib;IndyProtocols.lib;IndyCore.lib</AllPackageLibs>
+        <Icon_MainIcon>$(BDS)\bin\cbuilder_PROJECTICON.ico</Icon_MainIcon>
+        <ILINK_LibraryPath>Base\Comp\;Library\pugixml\pugixml-1.8\;Library\pugixml\;Base\HWEngine\Motor8Axis\;Base\HWEngine\CK3M\;Base\PinBlob\;Base\FDC\;Base\MCC\;Base\Interlock\;Communication\Utility\;Base\UtilityData\;Communication\Tester_LAN\;Communication\FTP\;Communication\CIM\;Base\Simulation\;Base\DCMotor\;Base\HWEngine\Linear\Include\;Base\HWEngine\Linear\;UI\IO\;Library\tinyxml\;Base\Language\;Communication\RS_Comm\Device\;Communication\RS_Comm\Drivers\TMS\;Communication\RS_Comm\Drivers\;Communication\RS_Comm\;Base\Device\;Library\gl\;Library\CPort40\;UI\PPIDV2\;UI\;Library\TCPIPModule\;AutoRun\;Base\HWEngine\;Base\HWEngine\Motor\;Base\HWEngine\IO\;Data\;Communication\GPIB\;Base\Scheduler\;Library\Log\;Base\Log\;Base\;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+        <ProjectType>CppVCLApplication</ProjectType>
+        <DCC_CBuilderOutput>JPHNE</DCC_CBuilderOutput>
+        <DynamicRTL>true</DynamicRTL>
+        <UsePackages>true</UsePackages>
+        <IntermediateOutputDir>.\$(Platform)\$(Config)</IntermediateOutputDir>
+        <FinalOutputDir>.\$(Platform)\$(Config)</FinalOutputDir>
+        <BCC_wpar>false</BCC_wpar>
+        <BCC_OptimizeForSpeed>true</BCC_OptimizeForSpeed>
+        <BCC_ExtendedErrorInfo>true</BCC_ExtendedErrorInfo>
+        <ILINK_TranslatedLibraryPath>$(BDSLIB)\$(PLATFORM)\release\$(LANGDIR);$(ILINK_TranslatedLibraryPath)</ILINK_TranslatedLibraryPath>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <ILINK_LibraryPath>D:\1.Yes_Project\2.My_Auto\440-YAF-8600A-TSP-4H_A6\Yes_Project\440-YAF-8600A_SDC_A6_Source\Base\HWEngine\CK3M\;D:\1.Yes_Project\2.My_Auto\440-YAF-8600A-TSP-4H_A6\Yes_Project\440-YAF-8600A_SDC_A6_Source\Base\HWEngine\Motor8Axis\;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+        <BCC_wpnf>false</BCC_wpnf>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <IncludePath>$(BDSINCLUDE)\windows\vcl;$(IncludePath)</IncludePath>
+        <PackageImports>DataSnapIndy10ServerTransport;tmsexdxe3;bindcompfmx;DBXSqliteDriver;vcldbx;fmx;rtl;dbrtl;DbxClientDriver;IndySystem;bindcomp;inetdb;vclib;inetdbbde;DBXInterBaseDriver;DataSnapClient;DataSnapCommon;DBXOdbcDriver;DataSnapServer;DataSnapProviderClient;xmlrtl;DBXSybaseASEDriver;ibxpress;DbxCommonDriver;vclimg;tmsdxe3;IndyProtocols;dbxcds;DBXMySQLDriver;MetropolisUILiveTile;soaprtl;vclactnband;bindengine;vcldb;vcldsnap;bindcompvcl;vclie;vcltouch;DBXDb2Driver;bcbsmp;websnap;DBXOracleDriver;CustomIPTransport;vclribbon;VclSmp;dsnap;IndyIPServer;DBXInformixDriver;fmxase;vcl;IndyCore;DataSnapConnectors;IndyIPCommon;CloudService;DBXMSSQLDriver;dsnapcon;DBXFirebirdDriver;inet;fmxobj;CodeSiteExpressPkg;tmswizdxe3;vclx;inetdbxpress;webdsnap;DBXSybaseASADriver;fmxdae;tmsxlsdxe3;bdertl;dbexpress;bcbie;adortl;IndyIPClient;$(PackageImports)</PackageImports>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=;ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win64)'!=''">
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=;ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <BCC_wpnf>false</BCC_wpnf>
+        <BCC_OptimizeForSpeed>false</BCC_OptimizeForSpeed>
+        <BCC_DisableOptimizations>true</BCC_DisableOptimizations>
+        <DCC_Optimize>false</DCC_Optimize>
+        <DCC_DebugInfoInExe>true</DCC_DebugInfoInExe>
+        <BCC_InlineFunctionExpansion>false</BCC_InlineFunctionExpansion>
+        <BCC_UseRegisterVariables>None</BCC_UseRegisterVariables>
+        <DCC_Define>DEBUG</DCC_Define>
+        <BCC_DebugLineNumbers>true</BCC_DebugLineNumbers>
+        <TASM_DisplaySourceLines>true</TASM_DisplaySourceLines>
+        <BCC_StackFrames>true</BCC_StackFrames>
+        <ILINK_FullDebugInfo>true</ILINK_FullDebugInfo>
+        <TASM_Debugging>Full</TASM_Debugging>
+        <BCC_SourceDebuggingOn>true</BCC_SourceDebuggingOn>
+        <BCC_EnableCPPExceptions>true</BCC_EnableCPPExceptions>
+        <BCC_DisableFramePtrElimOpt>true</BCC_DisableFramePtrElimOpt>
+        <BCC_DisableSpellChecking>true</BCC_DisableSpellChecking>
+        <CLANG_UnwindTables>true</CLANG_UnwindTables>
+        <ILINK_LibraryPath>$(BDSLIB)\$(PLATFORM)\debug;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+        <ILINK_TranslatedLibraryPath>$(BDSLIB)\$(PLATFORM)\debug\$(LANGDIR);$(ILINK_TranslatedLibraryPath)</ILINK_TranslatedLibraryPath>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <ILINK_MapFileType>DetailedSegments</ILINK_MapFileType>
+        <IncludePath>Base\HWEngine\CK3M;D:\1.Yes_Project\2.My_Auto\440-YAF-8600A-TSP-4H_A6\Yes_Project\440-YAF-8600A_SDC_A6_Source\Base\HWEngine\Linear\Include;D:\1.Yes_Project\2.My_Auto\440-YAF-8600A-TSP-4H_A6\Yes_Project\440-YAF-8600A_SDC_A6_Source\Base\HWEngine\CK3M;$(IncludePath)</IncludePath>
+        <LinkPackageImports>rtl.bpi;vcl.bpi;bcbsmp.bpi;vclx.bpi;vclimg.bpi;tmsdxe3.bpi;adortl.bpi;dbrtl.bpi;bdertl.bpi;xmlrtl.bpi;vclactnband.bpi;vcldb.bpi;VclSmp.bpi;ibxpress.bpi;fmx.bpi;IndySystem.bpi;IndyProtocols.bpi;IndyCore.bpi</LinkPackageImports>
+        <Defines>_DEBUG;$(Defines)</Defines>
+        <BCC_MonitorInlinePtrAccess>true</BCC_MonitorInlinePtrAccess>
+        <BCC_MonitorGlobalAndStackData>true</BCC_MonitorGlobalAndStackData>
+        <BCC_MonitorThis>true</BCC_MonitorThis>
+        <Icon_MainIcon>ProbeStation_Icon1.ico</Icon_MainIcon>
+        <BCC_weas>false</BCC_weas>
+        <DCC_IMPLICIT_STRING_CAST>false</DCC_IMPLICIT_STRING_CAST>
+        <DCC_COMBINING_SIGNED_UNSIGNED>false</DCC_COMBINING_SIGNED_UNSIGNED>
+        <DCC_SYMBOL_DEPRECATED>false</DCC_SYMBOL_DEPRECATED>
+        <DCC_COMPARING_SIGNED_UNSIGNED>false</DCC_COMPARING_SIGNED_UNSIGNED>
+        <DCC_SYMBOL_PLATFORM>false</DCC_SYMBOL_PLATFORM>
+        <DCC_BOUNDS_ERROR>false</DCC_BOUNDS_ERROR>
+        <DCC_IMPLICIT_STRING_CAST_LOSS>false</DCC_IMPLICIT_STRING_CAST_LOSS>
+        <DCC_COMPARISON_FALSE>false</DCC_COMPARISON_FALSE>
+        <BCC_wiip>false</BCC_wiip>
+        <BCC_wpch>false</BCC_wpch>
+        <BCC_wdpr>false</BCC_wdpr>
+        <BCC_wpnf>false</BCC_wpnf>
+        <LinkPackageStatics>FmxTeeUI.lib;FMXTee.lib</LinkPackageStatics>
+        <FinalOutputDir>..\\..\\Prober_Bin\</FinalOutputDir>
+        <IntermediateOutputDir>..\Debug\</IntermediateOutputDir>
+        <ILINK_LibraryPath>Library\CPort40;Library\gl;Library\;D:\1.Yes_Project\2.My_Auto\440-YAF-8600A-TSP-4H_A6\Yes_Project\440-YAF-8600A_SDC_A6_Source\Base\HWEngine\Linear\Include;D:\1.Yes_Project\2.My_Auto\440-YAF-8600A-TSP-4H_A6\Yes_Project\440-YAF-8600A_SDC_A6_Source\Base\HWEngine\CK3M;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win64)'!=''">
+        <Defines>_DEBUG;$(Defines)</Defines>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <TASM_Debugging>None</TASM_Debugging>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win32)'!=''">
+        <Defines>NDEBUG;$(Defines)</Defines>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <IncludePath>Library\HyperGrid;Library\CPort40;C:\PROJECT\DEBUG;Library\gl;$(IncludePath)</IncludePath>
+        <IntermediateOutputDir>C:\PROJECT\DEBUG</IntermediateOutputDir>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <FinalOutputDir>C:\PROJECT\Prober_Bin\</FinalOutputDir>
+        <ILINK_LibraryPath>Library\HyperGrid;Library\CPort40;C:\PROJECT\DEBUG;Library\gl;Library\;$(BDSLIB)\$(PLATFORM)\debug;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win64)'!=''">
+        <Defines>NDEBUG;$(Defines)</Defines>
+    </PropertyGroup>
+    <ItemGroup>
+        <LibFiles Include="C:\233-YAF-8000A-LGD_6Head(파주2호기)\EQP\Source\ProbeStation_20141127\Base\HWEngine\Motor\pmc4pbci.lib" Condition="'$(Platform)'=='Win32'">
+            <BuildOrder>159</BuildOrder>
+            <IgnorePath>true</IgnorePath>
+        </LibFiles>
+        <CppCompile Include="AutoRun\uAutoEtc.cpp">
+            <DependentOn>AutoRun\uAutoEtc.h</DependentOn>
+            <BuildOrder>164</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoEvent.cpp">
+            <DependentOn>AutoRun\uAutoEvent.h</DependentOn>
+            <BuildOrder>157</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoGlassAlign.cpp">
+            <DependentOn>AutoRun\uAutoGlassAlign.h</DependentOn>
+            <BuildOrder>78</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoGoldPlate.cpp">
+            <DependentOn>AutoRun\uAutoGoldPlate.h</DependentOn>
+            <BuildOrder>158</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoInitial.cpp">
+            <DependentOn>AutoRun\uAutoInitial.h</DependentOn>
+            <BuildOrder>79</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoLinear.cpp">
+            <DependentOn>AutoRun\uAutoLinear.h</DependentOn>
+            <BuildOrder>80</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoMeasure.cpp">
+            <DependentOn>AutoRun\uAutoMeasure.h</DependentOn>
+            <BuildOrder>81</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoRun.cpp">
+            <DependentOn>AutoRun\uAutoRun.h</DependentOn>
+            <BuildOrder>83</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoStage.cpp">
+            <DependentOn>AutoRun\uAutoStage.h</DependentOn>
+            <BuildOrder>84</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoTester.cpp">
+            <DependentOn>AutoRun\uAutoTester.h</DependentOn>
+            <BuildOrder>178</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoTipCleaning.cpp">
+            <DependentOn>AutoRun\uAutoTipCleaning.h</DependentOn>
+            <BuildOrder>86</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="AutoRun\uAutoVision.cpp">
+            <DependentOn>AutoRun\uAutoVision.h</DependentOn>
+            <BuildOrder>87</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Comp\clsCompMng.cpp">
+            <DependentOn>Base\Comp\clsCompMng.h</DependentOn>
+            <BuildOrder>207</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\DCMotor\uDCMotorControl.cpp">
+            <DependentOn>Base\DCMotor\uDCMotorControl.h</DependentOn>
+            <BuildOrder>161</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Device\clsDevice_Manager.cpp">
+            <DependentOn>Base\Device\clsDevice_Manager.h</DependentOn>
+            <BuildOrder>152</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Device\uBLMea.cpp">
+            <DependentOn>Base\Device\uBLMea.h</DependentOn>
+            <BuildOrder>153</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Device\uBLSeq.cpp">
+            <DependentOn>Base\Device\uBLSeq.h</DependentOn>
+            <BuildOrder>153</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Device\uHCSeq.cpp">
+            <DependentOn>Base\Device\uHCSeq.h</DependentOn>
+            <BuildOrder>154</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Device\uTLSeq.cpp">
+            <DependentOn>Base\Device\uTLSeq.h</DependentOn>
+            <BuildOrder>184</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\FDC\dm_FDC.cpp">
+            <Form>dmFDC</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+            <DependentOn>Base\FDC\dm_FDC.h</DependentOn>
+            <BuildOrder>175</BuildOrder>
+        </CppCompile>
+        <LibFiles Include="Base\HWEngine\CK3M\PowerPmac32.lib" Condition="'$(Platform)'=='Win32'">
+            <BuildOrder>195</BuildOrder>
+            <IgnorePath>true</IgnorePath>
+        </LibFiles>
+        <CppCompile Include="Base\HWEngine\CK3M\PowerPmacRuntime.cpp">
+            <BuildOrder>179</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\CK3M\uCK3M.cpp">
+            <DependentOn>Base\HWEngine\CK3M\uCK3M.h</DependentOn>
+            <BuildOrder>180</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\CK3M\uCK3MDriver.cpp">
+            <BuildOrder>181</BuildOrder>
+        </CppCompile>
+        <LibFiles Include="Base\HWEngine\IO\HSL_bc.lib" Condition="'$(Platform)'=='Win32'">
+            <BuildOrder>81</BuildOrder>
+            <IgnorePath>true</IgnorePath>
+        </LibFiles>
+        <CppCompile Include="Base\HWEngine\IO\uIOList.cpp">
+            <DependentOn>Base\HWEngine\IO\uIOList.h</DependentOn>
+            <BuildOrder>182</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\Linear\Include\Runtime.cpp">
+            <BuildOrder>197</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\Linear\uLinear.cpp">
+            <DependentOn>Base\HWEngine\Linear\uLinear.h</DependentOn>
+            <BuildOrder>183</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\Linear\uLinearDriver.cpp">
+            <DependentOn>Base\HWEngine\Linear\uLinearDriver.h</DependentOn>
+            <BuildOrder>184</BuildOrder>
+        </CppCompile>
+        <LibFiles Include="Base\HWEngine\Motor8Axis\MC8000P.lib" Condition="'$(Platform)'=='Win32'">
+            <BuildOrder>196</BuildOrder>
+            <IgnorePath>true</IgnorePath>
+        </LibFiles>
+        <CppCompile Include="Base\HWEngine\Motor8Axis\uMotorMC8020.cpp">
+            <DependentOn>Base\HWEngine\Motor8Axis\uMotorMC8020.h</DependentOn>
+            <BuildOrder>188</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\Motor8Axis\uMotorMC8082Driver.cpp">
+            <DependentOn>Base\HWEngine\Motor8Axis\uMotorMC8082Driver.h</DependentOn>
+            <BuildOrder>189</BuildOrder>
+        </CppCompile>
+        <LibFiles Include="Base\HWEngine\Motor\pmc4pbci.lib" Condition="'$(Platform)'=='Win32'">
+            <BuildOrder>133</BuildOrder>
+            <IgnorePath>true</IgnorePath>
+        </LibFiles>
+        <CppCompile Include="Base\HWEngine\Motor\uMotor.cpp">
+            <DependentOn>Base\HWEngine\Motor\uMotor.h</DependentOn>
+            <BuildOrder>185</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\Motor\uMotorMcx314.cpp">
+            <DependentOn>Base\HWEngine\Motor\uMotorMcx314.h</DependentOn>
+            <BuildOrder>186</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\Motor\uMotorMcx314Parameter.cpp">
+            <DependentOn>Base\HWEngine\Motor\uMotorMcx314Parameter.h</DependentOn>
+            <BuildOrder>187</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\uHWCommon.cpp">
+            <DependentOn>Base\HWEngine\uHWCommon.h</DependentOn>
+            <BuildOrder>190</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\uHWEngineObject.cpp">
+            <DependentOn>Base\HWEngine\uHWEngineObject.h</DependentOn>
+            <BuildOrder>191</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\HWEngine\uHWEngineSimul.cpp">
+            <DependentOn>Base\HWEngine\uHWEngineSimul.h</DependentOn>
+            <BuildOrder>192</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Interlock\clsEMSInterlock.cpp">
+            <DependentOn>Base\Interlock\clsEMSInterlock.h</DependentOn>
+            <BuildOrder>160</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Language\uLanguageConvertor.cpp">
+            <DependentOn>Base\Language\uLanguageConvertor.h</DependentOn>
+            <BuildOrder>145</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Log\uLogAlarmHistory.cpp">
+            <DependentOn>Base\Log\uLogAlarmHistory.h</DependentOn>
+            <BuildOrder>8</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Log\uLogCommon.cpp">
+            <DependentOn>Base\Log\uLogCommon.h</DependentOn>
+            <BuildOrder>9</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Log\uLogMng.cpp">
+            <DependentOn>Base\Log\uLogMng.h</DependentOn>
+            <BuildOrder>157</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\MCC\clsMCC.cpp">
+            <DependentOn>Base\MCC\clsMCC.h</DependentOn>
+            <BuildOrder>180</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\MCC\dm_MCC.cpp">
+            <Form>dmMCC</Form>
+            <DesignClass>TDataModule</DesignClass>
+            <DependentOn>Base\MCC\dm_MCC.h</DependentOn>
+            <BuildOrder>169</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\MCC\FileModify.cpp">
+            <BuildOrder>170</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\MCC\uMCCLog.cpp">
+            <DependentOn>Base\MCC\uMCCLog.h</DependentOn>
+            <BuildOrder>171</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\PinBlob\clsPinBlobMng.cpp">
+            <DependentOn>Base\PinBlob\clsPinBlobMng.h</DependentOn>
+            <BuildOrder>188</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Scheduler\uJobData.cpp">
+            <DependentOn>Base\Scheduler\uJobData.h</DependentOn>
+            <BuildOrder>36</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Scheduler\uJobDataList.cpp">
+            <DependentOn>Base\Scheduler\uJobDataList.h</DependentOn>
+            <BuildOrder>159</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Scheduler\uThrScheduler.cpp">
+            <DependentOn>Base\Scheduler\uThrScheduler.h</DependentOn>
+            <BuildOrder>37</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Scheduler\uYESUtils.cpp">
+            <DependentOn>Base\Scheduler\uYESUtils.h</DependentOn>
+            <BuildOrder>143</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\Simulation\uSimulEvent.cpp">
+            <DependentOn>Base\Simulation\uSimulEvent.h</DependentOn>
+            <BuildOrder>163</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Base\uCommon.cpp">
+            <DependentOn>Base\uCommon.h</DependentOn>
+            <BuildOrder>87</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="CHILDWIN.CPP">
+            <Form>MDIChild</Form>
+            <DependentOn>CHILDWIN.h</DependentOn>
+            <BuildOrder>142</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\CIM\uDMCIMComm.cpp">
+            <Form>DMCIMComm</Form>
+            <DesignClass>TDataModule</DesignClass>
+            <DependentOn>Communication\CIM\uDMCIMComm.h</DependentOn>
+            <BuildOrder>177</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\CIM\u_GlobarVar.cpp">
+            <DependentOn>Communication\CIM\u_GlobarVar.h</DependentOn>
+            <BuildOrder>179</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\FTP\uDMFTP2.cpp">
+            <Form>dmFTP2</Form>
+            <DesignClass>TDataModule</DesignClass>
+            <DependentOn>Communication\FTP\uDMFTP2.h</DependentOn>
+            <BuildOrder>180</BuildOrder>
+        </CppCompile>
+        <ObjFiles Include="Communication\GPIB\BorlandC_gpib-32.obj" Condition="'$(Platform)'=='Win32'">
+            <BuildOrder>145</BuildOrder>
+            <IgnorePath>true</IgnorePath>
+        </ObjFiles>
+        <CppCompile Include="Communication\GPIB\uCommGPIB.cpp">
+            <DependentOn>Communication\GPIB\uCommGPIB.h</DependentOn>
+            <BuildOrder>40</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\clsRS232.cpp">
+            <DependentOn>Communication\RS_Comm\clsRS232.h</DependentOn>
+            <BuildOrder>134</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\clsRS232_Device.cpp">
+            <DependentOn>Communication\RS_Comm\clsRS232_Device.h</DependentOn>
+            <BuildOrder>135</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\clsRS232_Manager.cpp">
+            <DependentOn>Communication\RS_Comm\clsRS232_Manager.h</DependentOn>
+            <BuildOrder>136</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\clsRS232_MsgControl.cpp">
+            <DependentOn>Communication\RS_Comm\clsRS232_MsgControl.h</DependentOn>
+            <BuildOrder>137</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uBLComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uBLComm.h</DependentOn>
+            <BuildOrder>157</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uBLMeacomm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uBLMeacomm.h</DependentOn>
+            <BuildOrder>158</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uEFUComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uEFUComm.h</DependentOn>
+            <BuildOrder>164</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uESDComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uESDComm.h</DependentOn>
+            <BuildOrder>203</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uG9SPComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uG9SPComm.h</DependentOn>
+            <BuildOrder>162</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uHCComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uHCComm.h</DependentOn>
+            <BuildOrder>159</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uI7107Comm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uI7107Comm.h</DependentOn>
+            <BuildOrder>151</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uIONComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uIONComm.h</DependentOn>
+            <BuildOrder>172</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uKM50_CComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uKM50_CComm.h</DependentOn>
+            <BuildOrder>152</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uTempHumiComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uTempHumiComm.h</DependentOn>
+            <BuildOrder>204</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uTGW10Comm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uTGW10Comm.h</DependentOn>
+            <BuildOrder>154</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uTLComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uTLComm.h</DependentOn>
+            <BuildOrder>185</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uTLMeacomm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uTLMeacomm.h</DependentOn>
+            <BuildOrder>186</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Device\uVCRComm.cpp">
+            <DependentOn>Communication\RS_Comm\Device\uVCRComm.h</DependentOn>
+            <BuildOrder>160</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevCI_MCV100.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevCI_MCV100.h</DependentOn>
+            <BuildOrder>141</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevD3298F.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevD3298F.h</DependentOn>
+            <BuildOrder>142</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevDCMotor.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevDCMotor.h</DependentOn>
+            <BuildOrder>143</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevESS6008.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevESS6008.h</DependentOn>
+            <BuildOrder>199</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevI7107.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevI7107.h</DependentOn>
+            <BuildOrder>155</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevKM50_C.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevKM50_C.h</DependentOn>
+            <BuildOrder>154</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevLV32.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevLV32.h</DependentOn>
+            <BuildOrder>178</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevMLD4.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevMLD4.h</DependentOn>
+            <BuildOrder>187</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevNEOS.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevNEOS.h</DependentOn>
+            <BuildOrder>199</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevPA10041.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevPA10041.h</DependentOn>
+            <BuildOrder>200</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevSXC104T.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevSXC104T.h</DependentOn>
+            <BuildOrder>204</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevT10.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevT10.h</DependentOn>
+            <BuildOrder>205</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevTES1307.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevTES1307.h</DependentOn>
+            <BuildOrder>153</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevTGW10.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevTGW10.h</DependentOn>
+            <BuildOrder>156</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevVSC108E.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevVSC108E.h</DependentOn>
+            <BuildOrder>174</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\clsDevYLC_101.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\clsDevYLC_101.h</DependentOn>
+            <BuildOrder>154</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\TMS\clsDevTM2.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\TMS\clsDevTM2.h</DependentOn>
+            <BuildOrder>155</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\Drivers\TMS\clsTMSTableMng.cpp">
+            <DependentOn>Communication\RS_Comm\Drivers\TMS\clsTMSTableMng.h</DependentOn>
+            <BuildOrder>156</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\uComDevice.cpp">
+            <DependentOn>Communication\RS_Comm\uComDevice.h</DependentOn>
+            <BuildOrder>139</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\RS_Comm\u_RS232.cpp">
+            <DependentOn>Communication\RS_Comm\u_RS232.h</DependentOn>
+            <BuildOrder>138</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\Tester_LAN\uCommTester.cpp">
+            <DependentOn>Communication\Tester_LAN\uCommTester.h</DependentOn>
+            <BuildOrder>151</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\Utility\clsESVMMng.cpp">
+            <DependentOn>Communication\Utility\clsESVMMng.h</DependentOn>
+            <BuildOrder>181</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\Utility\uCommAccura.cpp">
+            <DependentOn>Communication\Utility\uCommAccura.h</DependentOn>
+            <BuildOrder>206</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Communication\Utility\uCommPA10041.cpp">
+            <DependentOn>Communication\Utility\uCommPA10041.h</DependentOn>
+            <BuildOrder>155</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uDataObject.cpp">
+            <DependentOn>Data\uDataObject.h</DependentOn>
+            <BuildOrder>149</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLAlarmDataList.cpp">
+            <DependentOn>Data\uXMLAlarmDataList.h</DependentOn>
+            <BuildOrder>146</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLAlignData.cpp">
+            <DependentOn>Data\uXMLAlignData.h</DependentOn>
+            <BuildOrder>45</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLDataObjectN.cpp">
+            <DependentOn>Data\uXMLDataObjectN.h</DependentOn>
+            <BuildOrder>149</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLEtcData.cpp">
+            <DependentOn>Data\uXMLEtcData.h</DependentOn>
+            <BuildOrder>51</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLGoldPlate.cpp">
+            <DependentOn>Data\uXMLGoldPlate.h</DependentOn>
+            <BuildOrder>159</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLOptionData.cpp">
+            <DependentOn>Data\uXMLOptionData.h</DependentOn>
+            <BuildOrder>146</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLPosData.cpp">
+            <DependentOn>Data\uXMLPosData.h</DependentOn>
+            <BuildOrder>56</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLPPID_4Head2.cpp">
+            <DependentOn>Data\uXMLPPID_4Head2.h</DependentOn>
+            <BuildOrder>57</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLRunData.cpp">
+            <DependentOn>Data\uXMLRunData.h</DependentOn>
+            <BuildOrder>58</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLSpeedData.cpp">
+            <DependentOn>Data\uXMLSpeedData.h</DependentOn>
+            <BuildOrder>60</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLTimeData.cpp">
+            <DependentOn>Data\uXMLTimeData.h</DependentOn>
+            <BuildOrder>62</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Data\uXMLTipCleaning.cpp">
+            <DependentOn>Data\uXMLTipCleaning.h</DependentOn>
+            <BuildOrder>64</BuildOrder>
+        </CppCompile>
+        <DelphiCompile Include="Library\CPort40\CPort.pas">
+            <BuildOrder>163</BuildOrder>
+        </DelphiCompile>
+        <DelphiCompile Include="Library\CPort40\CPortTypes.pas">
+            <BuildOrder>164</BuildOrder>
+        </DelphiCompile>
+        <None Include="Library\gl\gl.h">
+            <BuildOrder>147</BuildOrder>
+        </None>
+        <None Include="Library\gl\glaux.h">
+            <BuildOrder>148</BuildOrder>
+        </None>
+        <LibFiles Include="Library\gl\glaux.lib" Condition="'$(Platform)'=='Win32'">
+            <BuildOrder>149</BuildOrder>
+            <IgnorePath>true</IgnorePath>
+        </LibFiles>
+        <None Include="Library\gl\glu.h">
+            <BuildOrder>149</BuildOrder>
+        </None>
+        <CppCompile Include="Library\Log\uThrLogObject.cpp">
+            <DependentOn>Library\Log\uThrLogObject.h</DependentOn>
+            <BuildOrder>132</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Library\pugixml\pugixml-1.8\pugixml.cpp">
+            <BuildOrder>196</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Library\pugixml\uPugiTool.cpp">
+            <DependentOn>Library\pugixml\uPugiTool.h</DependentOn>
+            <BuildOrder>195</BuildOrder>
+        </CppCompile>
+        <DelphiCompile Include="Library\TCPIPModule\uComm.pas">
+            <BuildOrder>162</BuildOrder>
+        </DelphiCompile>
+        <CppCompile Include="Library\tinyxml\tinystr.cpp">
+            <BuildOrder>145</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Library\tinyxml\tinyxml.cpp">
+            <BuildOrder>146</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Library\tinyxml\tinyxmlerror.cpp">
+            <BuildOrder>147</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Library\tinyxml\tinyxmlparser.cpp">
+            <BuildOrder>148</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="ProbeStation.cpp">
+            <BuildOrder>0</BuildOrder>
+        </CppCompile>
+        <PCHCompile Include="ProbeStationPCH1.h">
+            <BuildOrder>1</BuildOrder>
+        </PCHCompile>
+        <None Include="Profiling\AQtimeModule1.aqt"/>
+        <CppCompile Include="ufrmMain.cpp">
+            <Form>MainForm</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>ufrmMain.h</DependentOn>
+            <BuildOrder>2</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\about.cpp">
+            <Form>AboutBox</Form>
+            <DependentOn>UI\about.h</DependentOn>
+            <BuildOrder>141</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\IO\uFrmIOAdd.cpp">
+            <Form>FrmIOAdd</Form>
+            <DependentOn>UI\IO\uFrmIOAdd.h</DependentOn>
+            <BuildOrder>116</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\IO\uFrmIOBoard.cpp">
+            <Form>FrmIOBoard</Form>
+            <DependentOn>UI\IO\uFrmIOBoard.h</DependentOn>
+            <BuildOrder>117</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\IO\uFrmIOBoardParent.cpp">
+            <Form>FrmIOBoardParent</Form>
+            <DependentOn>UI\IO\uFrmIOBoardParent.h</DependentOn>
+            <BuildOrder>118</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\IO\uFrmIOControl.cpp">
+            <Form>FrmIOControl</Form>
+            <DependentOn>UI\IO\uFrmIOControl.h</DependentOn>
+            <BuildOrder>119</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\IO\uFrmIORemove.cpp">
+            <Form>FrmIORemove</Form>
+            <DependentOn>UI\IO\uFrmIORemove.h</DependentOn>
+            <BuildOrder>120</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\IO\uFrmIOScanAll.cpp">
+            <Form>FrmIOScanAll</Form>
+            <DependentOn>UI\IO\uFrmIOScanAll.h</DependentOn>
+            <BuildOrder>121</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\PPIDV2\uFrmPPID4HeadV2.cpp">
+            <Form>frmPPID4HeadV2</Form>
+            <DependentOn>UI\PPIDV2\uFrmPPID4HeadV2.h</DependentOn>
+            <BuildOrder>140</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufmBL.cpp">
+            <Form>fmBL</Form>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\ufmBL.h</DependentOn>
+            <BuildOrder>94</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufmBLMea.cpp">
+            <Form>fmBLMea</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\ufmBLMea.h</DependentOn>
+            <BuildOrder>158</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufmHC.cpp">
+            <Form>fmHC</Form>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\ufmHC.h</DependentOn>
+            <BuildOrder>96</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFmHeadObject.cpp">
+            <Form>fmHeadObject</Form>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\uFmHeadObject.h</DependentOn>
+            <BuildOrder>97</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFmJogStageObject.cpp">
+            <Form>fmJogStageObject</Form>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\uFmJogStageObject.h</DependentOn>
+            <BuildOrder>98</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFmTemp.cpp">
+            <Form>FmTempHumi</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\uFmTemp.h</DependentOn>
+            <BuildOrder>204</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFmTL.cpp">
+            <Form>fmTL</Form>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\uFmTL.h</DependentOn>
+            <BuildOrder>183</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFramePinMotor.cpp">
+            <Form>fmPinMotor</Form>
+            <DesignClass>TFrame</DesignClass>
+            <DependentOn>UI\uFramePinMotor.h</DependentOn>
+            <BuildOrder>103</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmAlarmList.cpp">
+            <Form>frmAlarmList</Form>
+            <DependentOn>UI\uFrmAlarmList.h</DependentOn>
+            <BuildOrder>107</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmAlarm_CSOT.cpp">
+            <Form>FrmAlarmCSOT</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmAlarm_CSOT.h</DependentOn>
+            <BuildOrder>149</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmAlignControl.cpp">
+            <Form>frmAlignControl</Form>
+            <DependentOn>UI\uFrmAlignControl.h</DependentOn>
+            <BuildOrder>108</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmAutoRun.cpp">
+            <Form>frmAutoRun</Form>
+            <DependentOn>UI\uFrmAutoRun.h</DependentOn>
+            <BuildOrder>110</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufrmBLCalibration.cpp">
+            <Form>frmBLCalibration</Form>
+            <DependentOn>UI\ufrmBLCalibration.h</DependentOn>
+            <BuildOrder>111</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmBoxTemp.cpp">
+            <Form>frmBoxTemp</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmBoxTemp.h</DependentOn>
+            <BuildOrder>168</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufrmClampSensor.cpp">
+            <Form>frmClampIOMap</Form>
+            <DependentOn>UI\ufrmClampSensor.h</DependentOn>
+            <BuildOrder>204</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmCycleTest.cpp">
+            <Form>frmCycleTest</Form>
+            <DependentOn>UI\uFrmCycleTest.h</DependentOn>
+            <BuildOrder>112</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmDCMotor.cpp">
+            <Form>FrmDCMotor</Form>
+            <DependentOn>UI\uFrmDCMotor.h</DependentOn>
+            <BuildOrder>162</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufrmEcsSimul.cpp">
+            <Form>frmECSSimul</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\ufrmEcsSimul.h</DependentOn>
+            <BuildOrder>147</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmEtcData.cpp">
+            <Form>frmEtcData</Form>
+            <DependentOn>UI\uFrmEtcData.h</DependentOn>
+            <BuildOrder>113</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmEtcStatus.cpp">
+            <Form>frmEtcStatus</Form>
+            <DependentOn>UI\uFrmEtcStatus.h</DependentOn>
+            <BuildOrder>154</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmFDCListViewer.cpp">
+            <Form>FrmFDCList</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmFDCListViewer.h</DependentOn>
+            <BuildOrder>171</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmFM_Keymsg.cpp">
+            <Form>frmPMKeyMsg</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmFM_Keymsg.h</DependentOn>
+            <BuildOrder>166</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufrmFTPTest.cpp">
+            <Form>frmFTPTest</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\ufrmFTPTest.h</DependentOn>
+            <BuildOrder>152</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmGlassDataChange.cpp">
+            <Form>FrmGlassDataChange</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmGlassDataChange.h</DependentOn>
+            <BuildOrder>150</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmGoldPlate.cpp">
+            <Form>frmGoldenPlate</Form>
+            <DependentOn>UI\uFrmGoldPlate.h</DependentOn>
+            <BuildOrder>157</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmInitialize.cpp">
+            <Form>frmInitialize</Form>
+            <DependentOn>UI\uFrmInitialize.h</DependentOn>
+            <BuildOrder>117</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmJobControl.cpp">
+            <Form>FrmJobControl</Form>
+            <DependentOn>UI\uFrmJobControl.h</DependentOn>
+            <BuildOrder>147</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmJobMonitor.cpp">
+            <Form>FrmJobMonitor</Form>
+            <DependentOn>UI\uFrmJobMonitor.h</DependentOn>
+            <BuildOrder>148</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmLanguageConvertor.cpp">
+            <Form>frmLanguageConvertor</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmLanguageConvertor.h</DependentOn>
+            <BuildOrder>142</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmLock.cpp">
+            <Form>frmLock</Form>
+            <DependentOn>UI\uFrmLock.h</DependentOn>
+            <BuildOrder>120</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmLogIn.cpp">
+            <Form>frmLogIn</Form>
+            <DependentOn>UI\uFrmLogIn.h</DependentOn>
+            <BuildOrder>121</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmLogView.cpp">
+            <Form>FrmLogView</Form>
+            <DependentOn>UI\uFrmLogView.h</DependentOn>
+            <BuildOrder>122</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufrmLostGlass.cpp">
+            <Form>frmLostGlass</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\ufrmLostGlass.h</DependentOn>
+            <BuildOrder>153</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmMaintModeChange.cpp">
+            <Form>frmModeChange</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmMaintModeChange.h</DependentOn>
+            <BuildOrder>144</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmManualMain.cpp">
+            <Form>frmManualMain</Form>
+            <DependentOn>UI\uFrmManualMain.h</DependentOn>
+            <BuildOrder>123</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmPinStatus.cpp">
+            <Form>FrmPinStatus</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmPinStatus.h</DependentOn>
+            <BuildOrder>165</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmPLCMap_History.cpp">
+            <Form>frmPLCMap_History</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmPLCMap_History.h</DependentOn>
+            <BuildOrder>167</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmPM.cpp">
+            <Form>FrmPM</Form>
+            <DependentOn>UI\uFrmPM.h</DependentOn>
+            <BuildOrder>151</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmPMCodeSelect.cpp">
+            <Form>FrmPMCodeSelect</Form>
+            <DependentOn>UI\uFrmPMCodeSelect.h</DependentOn>
+            <BuildOrder>177</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmPM_KR.cpp">
+            <Form>frmPM_KR</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmPM_KR.h</DependentOn>
+            <BuildOrder>161</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmPosData.cpp">
+            <Form>frmPosData</Form>
+            <DependentOn>UI\uFrmPosData.h</DependentOn>
+            <BuildOrder>126</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufrmPPID_UPDATE.cpp">
+            <Form>frmPPIDUpdate</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\ufrmPPID_UPDATE.h</DependentOn>
+            <BuildOrder>182</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmRepeatTest.cpp">
+            <Form>FrmRepeatTest</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmRepeatTest.h</DependentOn>
+            <BuildOrder>159</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmRestartConfirm_TSP.cpp">
+            <Form>FrmRestartConfirm</Form>
+            <DependentOn>UI\uFrmRestartConfirm_TSP.h</DependentOn>
+            <BuildOrder>206</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmRunData.cpp">
+            <Form>frmRunData</Form>
+            <DependentOn>UI\uFrmRunData.h</DependentOn>
+            <BuildOrder>127</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmScrap.cpp">
+            <Form>frmScrap</Form>
+            <DependentOn>UI\uFrmScrap.h</DependentOn>
+            <BuildOrder>177</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmSensorStatus.cpp">
+            <Form>frmSensorStatus</Form>
+            <DependentOn>UI\uFrmSensorStatus.h</DependentOn>
+            <BuildOrder>153</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmSpeedData.cpp">
+            <Form>frmSpeedData</Form>
+            <DependentOn>UI\uFrmSpeedData.h</DependentOn>
+            <BuildOrder>131</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmSplash.cpp">
+            <Form>frmSplash</Form>
+            <DependentOn>UI\uFrmSplash.h</DependentOn>
+            <BuildOrder>132</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmStageNavigator.cpp">
+            <Form>frmStageNavigator</Form>
+            <DependentOn>UI\uFrmStageNavigator.h</DependentOn>
+            <BuildOrder>133</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmStageOperation.cpp">
+            <Form>frmStageOperation</Form>
+            <DependentOn>UI\uFrmStageOperation.h</DependentOn>
+            <BuildOrder>134</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmStageRoughness.cpp">
+            <Form>FrmStageRough</Form>
+            <DependentOn>UI\uFrmStageRoughness.h</DependentOn>
+            <BuildOrder>176</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmStartOption.cpp">
+            <Form>FrmStartOption</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmStartOption.h</DependentOn>
+            <BuildOrder>156</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmTesterControl.cpp">
+            <Form>frmTesterControl</Form>
+            <DependentOn>UI\uFrmTesterControl.h</DependentOn>
+            <BuildOrder>178</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmTesterFDC.cpp">
+            <Form>FrmTesterFDC</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmTesterFDC.h</DependentOn>
+            <BuildOrder>178</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmTimeData.cpp">
+            <Form>frmTimeData</Form>
+            <DependentOn>UI\uFrmTimeData.h</DependentOn>
+            <BuildOrder>136</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmTipCleaning2.cpp">
+            <Form>frmTipCleaning2</Form>
+            <DependentOn>UI\uFrmTipCleaning2.h</DependentOn>
+            <BuildOrder>137</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\ufrmUserManager.cpp">
+            <Form>frmUserManager</Form>
+            <DependentOn>UI\ufrmUserManager.h</DependentOn>
+            <BuildOrder>139</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmVCRKeyIn.cpp">
+            <Form>FrmVCRKeyIn</Form>
+            <DependentOn>UI\uFrmVCRKeyIn.h</DependentOn>
+            <BuildOrder>157</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmVCRMismatch.cpp">
+            <Form>FrmVCRMismatch</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmVCRMismatch.h</DependentOn>
+            <BuildOrder>156</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmVCRReadingFail.cpp">
+            <Form>FrmVCRReadingFail</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>UI\uFrmVCRReadingFail.h</DependentOn>
+            <BuildOrder>155</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmView.cpp">
+            <Form>frmView</Form>
+            <DependentOn>UI\uFrmView.h</DependentOn>
+            <BuildOrder>140</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmVisionControl.cpp">
+            <Form>frmVisionControl</Form>
+            <DependentOn>UI\uFrmVisionControl.h</DependentOn>
+            <BuildOrder>141</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uFrmWarning.cpp">
+            <Form>frmWarning</Form>
+            <DependentOn>UI\uFrmWarning.h</DependentOn>
+            <BuildOrder>142</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="UI\uJobEndMessage.cpp">
+            <DependentOn>UI\uJobEndMessage.h</DependentOn>
+            <BuildOrder>146</BuildOrder>
+        </CppCompile>
+        <FormResources Include="UI\IO\uFrmIOControl.dfm"/>
+        <FormResources Include="UI\IO\uFrmIOBoardParent.dfm"/>
+        <FormResources Include="UI\IO\uFrmIOBoard.dfm"/>
+        <FormResources Include="UI\PPIDV2\uFrmPPID4HeadV2.dfm"/>
+        <FormResources Include="UI\IO\uFrmIOScanAll.dfm"/>
+        <FormResources Include="UI\IO\uFrmIORemove.dfm"/>
+        <FormResources Include="UI\IO\uFrmIOAdd.dfm"/>
+        <FormResources Include="UI\about.dfm"/>
+        <FormResources Include="ufrmMain.dfm"/>
+        <FormResources Include="UI\uFrmAlarm_CSOT.dfm"/>
+        <FormResources Include="UI\uFrmAlarmList.dfm"/>
+        <FormResources Include="UI\uFramePinMotor.dfm"/>
+        <FormResources Include="UI\ufrmBLCalibration.dfm"/>
+        <FormResources Include="UI\uFrmAutoRun.dfm"/>
+        <FormResources Include="UI\uFrmAlignControl.dfm"/>
+        <FormResources Include="UI\uFmTL.dfm"/>
+        <FormResources Include="UI\ufmHC.dfm"/>
+        <FormResources Include="UI\ufmBLMea.dfm"/>
+        <FormResources Include="UI\ufmBL.dfm"/>
+        <FormResources Include="UI\uFmTemp.dfm"/>
+        <FormResources Include="UI\uFmJogStageObject.dfm"/>
+        <FormResources Include="UI\uFmHeadObject.dfm"/>
+        <FormResources Include="UI\uFrmSplash.dfm"/>
+        <FormResources Include="UI\uFrmSpeedData.dfm"/>
+        <FormResources Include="UI\uFrmSensorStatus.dfm"/>
+        <FormResources Include="UI\uFrmStageRoughness.dfm"/>
+        <FormResources Include="UI\uFrmStageOperation.dfm"/>
+        <FormResources Include="UI\uFrmStageNavigator.dfm"/>
+        <FormResources Include="UI\uFrmScrap.dfm"/>
+        <FormResources Include="UI\ufrmPPID_UPDATE.dfm"/>
+        <FormResources Include="UI\uFrmPosData.dfm"/>
+        <FormResources Include="UI\uFrmPM_KR.dfm"/>
+        <FormResources Include="UI\uFrmRunData.dfm"/>
+        <FormResources Include="UI\uFrmRestartConfirm_TSP.dfm"/>
+        <FormResources Include="UI\uFrmRepeatTest.dfm"/>
+        <FormResources Include="UI\uFrmView.dfm"/>
+        <FormResources Include="UI\uFrmVCRReadingFail.dfm"/>
+        <FormResources Include="UI\uFrmVCRMismatch.dfm"/>
+        <FormResources Include="UI\uFrmWarning.dfm"/>
+        <FormResources Include="UI\uFrmVisionControl.dfm"/>
+        <FormResources Include="UI\uFrmVCRKeyIn.dfm"/>
+        <FormResources Include="UI\uFrmTesterFDC.dfm"/>
+        <FormResources Include="UI\uFrmTesterControl.dfm"/>
+        <FormResources Include="UI\uFrmStartOption.dfm"/>
+        <FormResources Include="UI\ufrmUserManager.dfm"/>
+        <FormResources Include="UI\uFrmTipCleaning2.dfm"/>
+        <FormResources Include="UI\uFrmTimeData.dfm"/>
+        <FormResources Include="UI\ufrmFTPTest.dfm"/>
+        <FormResources Include="UI\uFrmFM_Keymsg.dfm"/>
+        <FormResources Include="UI\uFrmFDCListViewer.dfm"/>
+        <FormResources Include="UI\uFrmInitialize.dfm"/>
+        <FormResources Include="UI\uFrmGoldPlate.dfm"/>
+        <FormResources Include="UI\uFrmGlassDataChange.dfm"/>
+        <FormResources Include="UI\uFrmEtcStatus.dfm"/>
+        <FormResources Include="UI\uFrmCycleTest.dfm"/>
+        <FormResources Include="UI\ufrmClampSensor.dfm"/>
+        <FormResources Include="UI\uFrmBoxTemp.dfm"/>
+        <FormResources Include="UI\uFrmEtcData.dfm"/>
+        <FormResources Include="UI\ufrmEcsSimul.dfm"/>
+        <FormResources Include="UI\uFrmDCMotor.dfm"/>
+        <FormResources Include="UI\uFrmPinStatus.dfm"/>
+        <FormResources Include="UI\uFrmManualMain.dfm"/>
+        <FormResources Include="UI\uFrmMaintModeChange.dfm"/>
+        <FormResources Include="UI\uFrmPMCodeSelect.dfm"/>
+        <FormResources Include="UI\uFrmPM.dfm"/>
+        <FormResources Include="UI\uFrmPLCMap_History.dfm"/>
+        <FormResources Include="UI\ufrmLostGlass.dfm"/>
+        <FormResources Include="UI\uFrmLanguageConvertor.dfm"/>
+        <FormResources Include="UI\uFrmJobMonitor.dfm"/>
+        <FormResources Include="UI\uFrmJobControl.dfm"/>
+        <FormResources Include="UI\uFrmLogView.dfm"/>
+        <FormResources Include="UI\uFrmLogIn.dfm"/>
+        <FormResources Include="UI\uFrmLock.dfm"/>
+        <FormResources Include="Base\MCC\dm_MCC.dfm"/>
+        <FormResources Include="Base\FDC\dm_FDC.dfm"/>
+        <FormResources Include="Communication\FTP\uDMFTP2.dfm"/>
+        <FormResources Include="Communication\CIM\uDMCIMComm.dfm"/>
+        <FormResources Include="CHILDWIN.dfm"/>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>CPlusPlusBuilder.Personality.12</Borland.Personality>
+        <Borland.ProjectType>CppVCLApplication</Borland.ProjectType>
+        <BorlandProject>
+            <CPlusPlusBuilder.Personality>
+                <Source>
+                    <Source Name="MainSource">ProbeStation.cpp</Source>
+                </Source>
+                <VersionInfo>
+                    <VersionInfo Name="IncludeVerInfo">False</VersionInfo>
+                    <VersionInfo Name="AutoIncBuild">False</VersionInfo>
+                    <VersionInfo Name="MajorVer">1</VersionInfo>
+                    <VersionInfo Name="MinorVer">0</VersionInfo>
+                    <VersionInfo Name="Release">0</VersionInfo>
+                    <VersionInfo Name="Build">0</VersionInfo>
+                    <VersionInfo Name="Debug">False</VersionInfo>
+                    <VersionInfo Name="PreRelease">False</VersionInfo>
+                    <VersionInfo Name="Special">False</VersionInfo>
+                    <VersionInfo Name="Private">False</VersionInfo>
+                    <VersionInfo Name="DLL">False</VersionInfo>
+                    <VersionInfo Name="Locale">1033</VersionInfo>
+                    <VersionInfo Name="CodePage">1252</VersionInfo>
+                </VersionInfo>
+                <VersionInfoKeys>
+                    <VersionInfoKeys Name="CompanyName"/>
+                    <VersionInfoKeys Name="FileDescription"/>
+                    <VersionInfoKeys Name="FileVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="InternalName"/>
+                    <VersionInfoKeys Name="LegalCopyright"/>
+                    <VersionInfoKeys Name="LegalTrademarks"/>
+                    <VersionInfoKeys Name="OriginalFilename"/>
+                    <VersionInfoKeys Name="ProductName"/>
+                    <VersionInfoKeys Name="ProductVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="Comments"/>
+                    <VersionInfoKeys Name="CFBundleName"/>
+                    <VersionInfoKeys Name="CFBundleDisplayName"/>
+                    <VersionInfoKeys Name="CFBundleIdentifier"/>
+                    <VersionInfoKeys Name="CFBundleVersion"/>
+                    <VersionInfoKeys Name="CFBundlePackageType"/>
+                    <VersionInfoKeys Name="CFBundleSignature"/>
+                    <VersionInfoKeys Name="CFBundleAllowMixedLocalizations"/>
+                    <VersionInfoKeys Name="CFBundleExecutable"/>
+                </VersionInfoKeys>
+                <ProjectProperties>
+                    <ProjectProperties Name="AutoShowDeps">False</ProjectProperties>
+                    <ProjectProperties Name="ManagePaths">True</ProjectProperties>
+                    <ProjectProperties Name="VerifyPackages">True</ProjectProperties>
+                </ProjectProperties>
+                <Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\bcboffice2k170.bpl">Embarcadero C++Builder Office 2000 Servers Package</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\bcbofficexp170.bpl">Embarcadero C++Builder Office XP Servers Package</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dcloffice2k170.bpl">Microsoft Office 2000 Sample Automation Server Wrapper Components</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dclofficexp170.bpl">Microsoft Office XP Sample Automation Server Wrapper Components</Excluded_Packages>
+                </Excluded_Packages>
+            </CPlusPlusBuilder.Personality>
+            <Deployment>
+                <DeployFile Condition="'$(DynamicRTL)'=='true' And '$(Multithreaded)'!='true'" LocalName="$(BDS)\bin\cc32120.dll" Class="DependencyModule">
+                    <Platform Name="Win32"/>
+                </DeployFile>
+                <DeployFile LocalName="..\..\Prober_Bin\ProbeStation.tds" Configuration="Debug" Class="DebugSymbols">
+                    <Platform Name="Win32">
+                        <RemoteName>ProbeStation.tds</RemoteName>
+                    </Platform>
+                </DeployFile>
+                <DeployFile Condition="'$(UsingDelphiRTL)'=='true'" LocalName="$(BDS)\bin\borlndmm.dll" Class="DependencyModule">
+                    <Platform Name="Win32"/>
+                </DeployFile>
+                <DeployFile Condition="'$(DynamicRTL)'=='true' And '$(Multithreaded)'=='true'" LocalName="$(BDS)\bin\cc32120mt.dll" Class="DependencyModule">
+                    <Platform Name="Win32"/>
+                </DeployFile>
+                <DeployFile Condition="'$(DynamicRTL)'=='true'" LocalName="$(BDS)\Redist\osx32\libcgcrtl.dylib" Class="DependencyModule">
+                    <Platform Name="OSX32"/>
+                </DeployFile>
+                <DeployFile LocalName="..\..\Prober_Bin\ProbeStation.exe" Configuration="Debug" Class="ProjectOutput">
+                    <Platform Name="Win32"/>
+                </DeployFile>
+                <DeployFile Condition="'$(DynamicRTL)'=='true'" LocalName="$(BDS)\Redist\osx32\libcgstl.dylib" Class="DependencyModule">
+                    <Platform Name="OSX32"/>
+                </DeployFile>
+                <DeployClass Required="true" Name="DependencyPackage">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                        <Extensions>.bpl</Extensions>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DependencyModule">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                        <Extensions>.dll;.bpl</Extensions>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch2048">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXInfoPList">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSDeviceInfoPList">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch1024">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSResource">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSSimulatorInfoPList">
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXEntitlements">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Launch640">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXResource">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\Resources</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Launch320">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch768">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Required="true" Name="ProjectOutput">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSDeviceResourceRules">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="File">
+                    <Platform Name="iOSDevice">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DebugSymbols">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DependencyFramework">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.framework</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSEntitlements">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch1536">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AdditionalDebugSymbols">
+                    <Platform Name="iOSDevice">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <ProjectRoot Platform="iOSDevice" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="Win32" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="OSX32" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="iOSSimulator" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="Win64" Name="$(PROJECTNAME)"/>
+            </Deployment>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+                <Platform value="Win64">False</Platform>
+            </Platforms>
+            <ModelSupport>False</ModelSupport>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Cpp.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Cpp.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+    <Import Project="$(MSBuildProjectName).deployproj" Condition="Exists('$(MSBuildProjectName).deployproj')"/>
+</Project>

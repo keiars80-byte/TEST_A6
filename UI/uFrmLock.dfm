@@ -1,0 +1,40 @@
+object frmLock: TfrmLock
+  Left = 0
+  Top = 0
+  BorderStyle = bsNone
+  Caption = 'frmLock'
+  ClientHeight = 570
+  ClientWidth = 759
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  OnClose = FormClose
+  OnCloseQuery = FormCloseQuery
+  OnResize = FormResize
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Image1: TImage
+    Left = 0
+    Top = 0
+    Width = 759
+    Height = 570
+    Align = alClient
+    ExplicitLeft = 328
+    ExplicitTop = 232
+    ExplicitWidth = 105
+    ExplicitHeight = 105
+  end
+  object btnClose: TSpeedButton
+    Left = 560
+    Top = 8
+    Width = 169
+    Height = 57
+    Caption = 'Close'
+    OnClick = btnCloseClick
+  end
+end

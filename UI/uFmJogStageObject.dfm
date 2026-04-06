@@ -1,0 +1,1405 @@
+object fmJogStageObject: TfmJogStageObject
+  Left = 0
+  Top = 0
+  Width = 310
+  Height = 552
+  Color = clBtnFace
+  ParentBackground = False
+  ParentColor = False
+  TabOrder = 0
+  object pnlName: TPanel
+    Left = 3
+    Top = 8
+    Width = 305
+    Height = 25
+    Caption = 'Index / Theta'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clFuchsia
+    Font.Height = -16
+    Font.Name = 'Tahoma'
+    Font.Style = [fsBold]
+    ParentBackground = False
+    ParentFont = False
+    TabOrder = 0
+  end
+  object pnlThetaControl: TPanel
+    Left = 158
+    Top = 35
+    Width = 150
+    Height = 231
+    TabOrder = 1
+    object Panel6: TPanel
+      Left = 16
+      Top = 5
+      Width = 105
+      Height = 105
+      BevelOuter = bvNone
+      TabOrder = 0
+      object Panel7: TPanel
+        Left = 0
+        Top = 0
+        Width = 105
+        Height = 35
+        Align = alTop
+        BevelOuter = bvNone
+        TabOrder = 0
+      end
+      object Panel8: TPanel
+        Left = 0
+        Top = 70
+        Width = 105
+        Height = 35
+        Align = alTop
+        BevelOuter = bvNone
+        TabOrder = 1
+        object sbtnThetaHome: TSpeedButton
+          Left = 0
+          Top = 6
+          Width = 28
+          Height = 21
+          Caption = 'H'
+          OnClick = sbtnThetaHomeClick
+        end
+      end
+      object Panel9: TPanel
+        Left = 0
+        Top = 35
+        Width = 105
+        Height = 35
+        Align = alTop
+        BevelOuter = bvNone
+        TabOrder = 2
+        object btnThetaNeg: TSpeedButton
+          Left = 0
+          Top = 0
+          Width = 35
+          Height = 35
+          Align = alLeft
+          Glyph.Data = {
+            AE060000424DAE06000000000000360000002800000018000000170000000100
+            18000000000078060000C40E0000C40E00000000000000000000C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D400
+            0000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D40000000000000808080B0B0B060606000000000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D40000000000000E0E0E0E0E0E1010100F0F0F0E0E0E090909000000C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D40000000000000000000C0C0C1010101111111414145636366B4040101010
+            0B0B0B000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D40000000000000000000B0B0B0F0F0F121212181515613D3D955B5BA7
+            64648B54541111110D0D0D000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D40000000000000000000A0A0A0C0C0C0F0F0F1C17176D43439D5F
+            5FAB6767AA6666A865658A53531111110C0C0C000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D40000000000000000000404040808080C0C0C231919734444
+            A05F5FAD6868AD6868AD6868AC6767AA65658B53531010100C0C0C000000C8D0
+            D4C8D0D4C8D0D4C8D0D400000000000000000004040405050507070727191977
+            4444A05B5BAA6363AC6565AE6767AE6767AE6767AC6565AB64648B51510F0F0F
+            090909000000C8D0D4C8D0D4C8D0D4C8D0D40000000000000202020303032D19
+            197841419D5656A55C5CA85F5FAB6262AD6464AE6565AE6565AE6565AD6464AA
+            61618A4F4F0D0D0D070707000000C8D0D4C8D0D4C8D0D4C8D0D4000000000000
+            4724247E42429C5353A05757A45A5AA75E5EAA6262AE6666AF6868B16969B16A
+            6AB16A6AB06A6AAE68688C51510C0C0C070707000000C8D0D4C8D0D4C8D0D4C8
+            D0D40000009249499E5B5BA46363A66565A96767AC6A6AAE6C6CB16E6EB47070
+            B57171B67272B67272B57171B47171B26E6E8E54540C0C0C050505000000C8D0
+            D4C8D0D4C8D0D4C8D0D4000000954A4AA26262A96D6DAC6E6EAE7070B07272B2
+            7373B47474B77777B77878B97878B97878B87878B77777B575758F58580B0B0B
+            020202000000C8D0D4C8D0D4C8D0D4C8D0D40000004623239048489C5555AA6C
+            6CB07575B47A7AB67C7CB97D7DBA7F7FBC8080BC8080BC8080BC8080BB7F7FB8
+            7C7C915B5B0B0B0B020202000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            0000000000008C4747A05A5AAD6F6FB67D7DBC8585BD8686BE8787BF8787BF87
+            87BE8787BD8686BC84849560600B0B0B000000000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000000000854444A05858AD6D6DBA8282
+            C18F8FC28F8FC28F8FC28F8FC18F8FBF8C8C9664640C0C0C000000000000C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D400000000
+            00008140409D5353A76363B98080C49595C69999C69898C294949865650B0B0B
+            000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4000000000000723838984B4B9E5353B77F7FC89E9EC5
+            9999945D5D070707000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40000000000006A35
+            35954B4BA15D5DB47D7D955454010101000000000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D40000000000004C2525934949924949000000000000000000C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000000000000000
+            000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4}
+          OnMouseDown = btnThetaNegMouseDown
+          OnMouseUp = btnThetaMouseUp
+          ExplicitLeft = 5
+        end
+        object sbtnThetaSpeedSet: TSpeedButton
+          Left = 35
+          Top = 0
+          Width = 35
+          Height = 35
+          Align = alLeft
+          Caption = 'L'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlue
+          Font.Height = -19
+          Font.Name = 'Tahoma'
+          Font.Style = [fsBold]
+          ParentFont = False
+          OnClick = sbtnThetaSpeedSetClick
+        end
+        object btnThetaPos: TSpeedButton
+          Left = 70
+          Top = 0
+          Width = 35
+          Height = 35
+          Align = alLeft
+          Glyph.Data = {
+            AE060000424DAE06000000000000360000002800000018000000170000000100
+            18000000000078060000C40E0000C40E00000000000000000000C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000000000000000000000C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40000000A0A0A0A0A0A0E0E
+            0E0D0D0D0E0E0E000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000
+            0C0C0C0E0E0E1111111010100F0F0F0B0B0B0D0D0D000000000000C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D40000009252527143431D19191717171515151313131111110F0F0F
+            0A0A0A000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D40C0C0C9C5A5AA663639E5F5F6A44442822221A
+            1A1A1616161414141010100E0E0E090909000000000000C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40C0C0C9D5A5AA76464A966
+            66AB6868A56464764C4C2E24241818181414141010100D0D0D08080808080800
+            0000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40C0C0C
+            9D5959A86363AA6666AC6767AF6A6AAF6A6AA967677D4E4E3426261414141010
+            100B0B0B090909030303000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D40000009E5858A96363AB6565AD6666AF6868AF6868AF6868AE6767
+            A96464834E4E3725250E0E0E0A0A0A0808080404040303030000000000000000
+            00C8D0D4C8D0D4C8D0D4C8D0D40000009E5858A96161AA6262AD6464AE6666AF
+            6767AF6767AE6565AD6464AA6161A75E5E844A4A3D2424080808060606040404
+            020202000000000000C8D0D4C8D0D4C8D0D4C8D0D40000009D5555AB6464AE68
+            68B06A6AB16B6BB26C6CB26B6BB16A6AAF6868AC6565A96161A65E5EA2595986
+            4A4A442525070606010101000000000000C8D0D4C8D0D4C8D0D4C8D0D4000000
+            9B5353AE6A6AB36F6FB47171B57171B67373B67373B57171B47171B26F6FAF6D
+            6DAD6B6BAA6868A76666A36262814848030303000000000000C8D0D4C8D0D4C8
+            D0D4C8D0D40000009A5151B16E6EB57676B77878B87878B87878B87878B77878
+            B77878B57575B27373B07272AE7070AC6F6FA668688548480000000000000000
+            00C8D0D4C8D0D4C8D0D4C8D0D4000000994F4FB47575B97E7EBB7F7FBC8080BC
+            8080BC8080BC8080BA7F7FB97E7EB67C7CB47979AE72729558585D3131000000
+            000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4000000974D4DB67B7BBD86
+            86BD8686BF8787BF8787BF8787BE8787BC8585B87F7FAF7272965959502B2B00
+            0000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000
+            954D4DB98181C18F8FC18F8FC28F8FC28F8FC18E8EBA8181AB6C6C9053533F21
+            21000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4000000954B4BBC8888C49898C69898C49696BC8787A66767864A4A
+            301919000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4000000944949BE8F8FC9A1A1C09090A365657C
+            40401A0D0D000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000974A4AAF7777A164
+            64743D3D0C0505000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000
+            9A4D4D884444000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4}
+          OnMouseDown = btnThetaPosMouseDown
+          OnMouseUp = btnThetaMouseUp
+        end
+      end
+    end
+    object sldTheta: TTrackBar
+      Left = 129
+      Top = 4
+      Width = 16
+      Height = 105
+      Ctl3D = False
+      Max = 1000
+      Min = 1
+      Orientation = trVertical
+      ParentCtl3D = False
+      PageSize = 1
+      Frequency = 10
+      Position = 1
+      PositionToolTip = ptBottom
+      SelStart = 1
+      TabOrder = 1
+      ThumbLength = 10
+      TickMarks = tmTopLeft
+      TickStyle = tsNone
+    end
+    object pnlTheta0: TPanel
+      Left = 3
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '0"'
+      ParentBackground = False
+      TabOrder = 2
+      OnClick = pnlTheta0Click
+    end
+    object pnlThetaLoad: TPanel
+      Left = 3
+      Top = 195
+      Width = 143
+      Height = 30
+      Caption = 'Loading/Unloaidng'
+      ParentBackground = False
+      TabOrder = 3
+      OnClick = pnlThetaLoadClick
+    end
+    object pnlTheta90: TPanel
+      Left = 40
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '90"'
+      ParentBackground = False
+      TabOrder = 4
+      OnClick = pnlTheta90Click
+    end
+    object pnlTheta180: TPanel
+      Left = 77
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '180"'
+      ParentBackground = False
+      TabOrder = 5
+      OnClick = pnlTheta180Click
+    end
+    object pnlTheta270: TPanel
+      Left = 113
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '-90"'
+      ParentBackground = False
+      TabOrder = 6
+      OnClick = pnlTheta270Click
+    end
+    object edtThetaPosition: TEdit
+      Left = 80
+      Top = 112
+      Width = 65
+      Height = 19
+      BevelInner = bvNone
+      BevelOuter = bvNone
+      BorderStyle = bsNone
+      Color = clSilver
+      ImeName = 'Microsoft IME 2003'
+      ReadOnly = True
+      TabOrder = 7
+      Text = '0'
+    end
+    object Panel28: TPanel
+      Left = 7
+      Top = 112
+      Width = 70
+      Height = 20
+      Caption = 'Position'
+      Color = 14520184
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWhite
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 8
+    end
+    object pnlThetaNegative: TPanel
+      Left = 7
+      Top = 43
+      Width = 8
+      Height = 28
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 9
+    end
+    object pnlThetaPositive: TPanel
+      Left = 122
+      Top = 43
+      Width = 8
+      Height = 28
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 10
+    end
+  end
+  object pnlIndexContorl: TPanel
+    Left = 4
+    Top = 35
+    Width = 150
+    Height = 231
+    TabOrder = 2
+    object pnlIndexJogBack: TPanel
+      Left = 15
+      Top = 4
+      Width = 105
+      Height = 105
+      BevelOuter = bvNone
+      TabOrder = 0
+      object Panel4: TPanel
+        Left = 0
+        Top = 70
+        Width = 105
+        Height = 35
+        Align = alTop
+        BevelOuter = bvNone
+        TabOrder = 1
+        object btnServoOff: TSpeedButton
+          Left = 36
+          Top = 7
+          Width = 32
+          Height = 21
+          Caption = 'OFF'
+          OnClick = btnServoOffClick
+        end
+        object btnServoOn: TSpeedButton
+          Left = 3
+          Top = 7
+          Width = 32
+          Height = 21
+          Caption = 'ON'
+          OnClick = btnServoOnClick
+        end
+        object sbtnIndexHome: TSpeedButton
+          Left = 69
+          Top = 7
+          Width = 28
+          Height = 21
+          Caption = 'H'
+          OnClick = sbtnIndexHomeClick
+        end
+      end
+      object Panel3: TPanel
+        Left = 0
+        Top = 0
+        Width = 105
+        Height = 35
+        Align = alTop
+        BevelOuter = bvNone
+        TabOrder = 0
+        object SpeedButton1: TSpeedButton
+          Left = 77
+          Top = 14
+          Width = 28
+          Height = 21
+          Caption = 'L'
+          OnClick = SpeedButton1Click
+        end
+      end
+      object Panel10: TPanel
+        Left = 0
+        Top = 35
+        Width = 105
+        Height = 35
+        Align = alTop
+        BevelOuter = bvNone
+        TabOrder = 2
+        object btnIndexNeg: TSpeedButton
+          Left = 0
+          Top = 0
+          Width = 35
+          Height = 35
+          Align = alLeft
+          Glyph.Data = {
+            AE060000424DAE06000000000000360000002800000018000000170000000100
+            18000000000078060000C40E0000C40E00000000000000000000C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D400
+            0000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D40000000000000808080B0B0B060606000000000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D40000000000000E0E0E0E0E0E1010100F0F0F0E0E0E090909000000C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D40000000000000000000C0C0C1010101111111414145636366B4040101010
+            0B0B0B000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D40000000000000000000B0B0B0F0F0F121212181515613D3D955B5BA7
+            64648B54541111110D0D0D000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D40000000000000000000A0A0A0C0C0C0F0F0F1C17176D43439D5F
+            5FAB6767AA6666A865658A53531111110C0C0C000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D40000000000000000000404040808080C0C0C231919734444
+            A05F5FAD6868AD6868AD6868AC6767AA65658B53531010100C0C0C000000C8D0
+            D4C8D0D4C8D0D4C8D0D400000000000000000004040405050507070727191977
+            4444A05B5BAA6363AC6565AE6767AE6767AE6767AC6565AB64648B51510F0F0F
+            090909000000C8D0D4C8D0D4C8D0D4C8D0D40000000000000202020303032D19
+            197841419D5656A55C5CA85F5FAB6262AD6464AE6565AE6565AE6565AD6464AA
+            61618A4F4F0D0D0D070707000000C8D0D4C8D0D4C8D0D4C8D0D4000000000000
+            4724247E42429C5353A05757A45A5AA75E5EAA6262AE6666AF6868B16969B16A
+            6AB16A6AB06A6AAE68688C51510C0C0C070707000000C8D0D4C8D0D4C8D0D4C8
+            D0D40000009249499E5B5BA46363A66565A96767AC6A6AAE6C6CB16E6EB47070
+            B57171B67272B67272B57171B47171B26E6E8E54540C0C0C050505000000C8D0
+            D4C8D0D4C8D0D4C8D0D4000000954A4AA26262A96D6DAC6E6EAE7070B07272B2
+            7373B47474B77777B77878B97878B97878B87878B77777B575758F58580B0B0B
+            020202000000C8D0D4C8D0D4C8D0D4C8D0D40000004623239048489C5555AA6C
+            6CB07575B47A7AB67C7CB97D7DBA7F7FBC8080BC8080BC8080BC8080BB7F7FB8
+            7C7C915B5B0B0B0B020202000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            0000000000008C4747A05A5AAD6F6FB67D7DBC8585BD8686BE8787BF8787BF87
+            87BE8787BD8686BC84849560600B0B0B000000000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000000000854444A05858AD6D6DBA8282
+            C18F8FC28F8FC28F8FC28F8FC18F8FBF8C8C9664640C0C0C000000000000C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D400000000
+            00008140409D5353A76363B98080C49595C69999C69898C294949865650B0B0B
+            000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4000000000000723838984B4B9E5353B77F7FC89E9EC5
+            9999945D5D070707000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40000000000006A35
+            35954B4BA15D5DB47D7D955454010101000000000000C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D40000000000004C2525934949924949000000000000000000C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000000000000000
+            000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4}
+          OnMouseDown = btnIndexNegMouseDown
+          OnMouseUp = btnStageMouseUP
+          ExplicitLeft = 5
+          ExplicitTop = 1
+        end
+        object sbtnStageSpeedSet: TSpeedButton
+          Left = 35
+          Top = 0
+          Width = 35
+          Height = 35
+          Align = alLeft
+          Caption = 'L'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlue
+          Font.Height = -19
+          Font.Name = 'Tahoma'
+          Font.Style = [fsBold]
+          ParentFont = False
+          OnClick = sbtnStageSpeedSetClick
+          ExplicitLeft = 36
+        end
+        object btnIndexPos: TSpeedButton
+          Left = 70
+          Top = 0
+          Width = 35
+          Height = 35
+          Align = alLeft
+          Glyph.Data = {
+            AE060000424DAE06000000000000360000002800000018000000170000000100
+            18000000000078060000C40E0000C40E00000000000000000000C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000000000000000000000C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40000000A0A0A0A0A0A0E0E
+            0E0D0D0D0E0E0E000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000
+            0C0C0C0E0E0E1111111010100F0F0F0B0B0B0D0D0D000000000000C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D40000009252527143431D19191717171515151313131111110F0F0F
+            0A0A0A000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D40C0C0C9C5A5AA663639E5F5F6A44442822221A
+            1A1A1616161414141010100E0E0E090909000000000000C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40C0C0C9D5A5AA76464A966
+            66AB6868A56464764C4C2E24241818181414141010100D0D0D08080808080800
+            0000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D40C0C0C
+            9D5959A86363AA6666AC6767AF6A6AAF6A6AA967677D4E4E3426261414141010
+            100B0B0B090909030303000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D40000009E5858A96363AB6565AD6666AF6868AF6868AF6868AE6767
+            A96464834E4E3725250E0E0E0A0A0A0808080404040303030000000000000000
+            00C8D0D4C8D0D4C8D0D4C8D0D40000009E5858A96161AA6262AD6464AE6666AF
+            6767AF6767AE6565AD6464AA6161A75E5E844A4A3D2424080808060606040404
+            020202000000000000C8D0D4C8D0D4C8D0D4C8D0D40000009D5555AB6464AE68
+            68B06A6AB16B6BB26C6CB26B6BB16A6AAF6868AC6565A96161A65E5EA2595986
+            4A4A442525070606010101000000000000C8D0D4C8D0D4C8D0D4C8D0D4000000
+            9B5353AE6A6AB36F6FB47171B57171B67373B67373B57171B47171B26F6FAF6D
+            6DAD6B6BAA6868A76666A36262814848030303000000000000C8D0D4C8D0D4C8
+            D0D4C8D0D40000009A5151B16E6EB57676B77878B87878B87878B87878B77878
+            B77878B57575B27373B07272AE7070AC6F6FA668688548480000000000000000
+            00C8D0D4C8D0D4C8D0D4C8D0D4000000994F4FB47575B97E7EBB7F7FBC8080BC
+            8080BC8080BC8080BA7F7FB97E7EB67C7CB47979AE72729558585D3131000000
+            000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4000000974D4DB67B7BBD86
+            86BD8686BF8787BF8787BF8787BE8787BC8585B87F7FAF7272965959502B2B00
+            0000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000
+            954D4DB98181C18F8FC18F8FC28F8FC28F8FC18E8EBA8181AB6C6C9053533F21
+            21000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4000000954B4BBC8888C49898C69898C49696BC8787A66767864A4A
+            301919000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4000000944949BE8F8FC9A1A1C09090A365657C
+            40401A0D0D000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000974A4AAF7777A164
+            64743D3D0C0505000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4000000
+            9A4D4D884444000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4000000000000000000000000C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0
+            D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8
+            D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4
+            C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4C8D0D4}
+          OnMouseDown = btnIndexPosMouseDown
+          OnMouseUp = btnStageMouseUP
+          ExplicitLeft = 73
+          ExplicitTop = -6
+        end
+      end
+    end
+    object sldStage: TTrackBar
+      Left = 126
+      Top = 4
+      Width = 16
+      Height = 105
+      Ctl3D = True
+      Max = 1000
+      Min = 1
+      Orientation = trVertical
+      ParentCtl3D = False
+      PageSize = 1
+      Frequency = 10
+      Position = 1
+      PositionToolTip = ptBottom
+      SelStart = 1
+      TabOrder = 1
+      ThumbLength = 10
+      TickMarks = tmTopLeft
+      TickStyle = tsNone
+    end
+    object pnlAngle0: TPanel
+      Left = 7
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '0"'
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 2
+      OnClick = pnlAngle0Click
+    end
+    object pnlAngle90: TPanel
+      Left = 41
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '90"'
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 3
+      OnClick = pnlAngle90Click
+    end
+    object pnlAngle180: TPanel
+      Left = 75
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '180"'
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 4
+      OnClick = pnlAngle180Click
+    end
+    object pnlAngle270: TPanel
+      Left = 109
+      Top = 159
+      Width = 33
+      Height = 30
+      Caption = '-90"'
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 5
+      OnClick = pnlAngle270Click
+    end
+    object pnlAngleTransfer: TPanel
+      Left = 6
+      Top = 192
+      Width = 136
+      Height = 30
+      Caption = 'Loading/Unloaidng'
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 6
+      OnClick = pnlAngleTransferClick
+    end
+    object edtStagePosition: TEdit
+      Left = 79
+      Top = 112
+      Width = 63
+      Height = 19
+      BevelInner = bvNone
+      BevelOuter = bvNone
+      BorderStyle = bsNone
+      Color = clSilver
+      ImeName = 'Microsoft IME 2003'
+      ReadOnly = True
+      TabOrder = 7
+      Text = '0'
+    end
+    object edtStageEncoder: TEdit
+      Left = 79
+      Top = 133
+      Width = 63
+      Height = 19
+      BevelInner = bvNone
+      BevelOuter = bvNone
+      BorderStyle = bsNone
+      Color = clSilver
+      ImeName = 'Microsoft IME 2003'
+      ReadOnly = True
+      TabOrder = 8
+      Text = '0'
+    end
+    object Panel26: TPanel
+      Left = 6
+      Top = 111
+      Width = 70
+      Height = 20
+      Caption = 'Position'
+      Color = 14520184
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWhite
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 9
+    end
+    object Panel27: TPanel
+      Left = 6
+      Top = 133
+      Width = 70
+      Height = 20
+      Caption = 'Encoder'
+      Color = 14520184
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWhite
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 10
+    end
+    object pnlStageNegative: TPanel
+      Left = 6
+      Top = 42
+      Width = 8
+      Height = 28
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 11
+    end
+    object pnlStagePositive: TPanel
+      Left = 121
+      Top = 42
+      Width = 8
+      Height = 28
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 12
+    end
+  end
+  object pgLiftControl: TPageControl
+    Left = 1
+    Top = 415
+    Width = 306
+    Height = 136
+    ActivePage = TabSheet1
+    TabOrder = 3
+    object TabSheet1: TTabSheet
+      Caption = 'Move'
+      ExplicitLeft = 0
+      ExplicitTop = 0
+      ExplicitWidth = 0
+      ExplicitHeight = 0
+      object btnIndexMove: TSpeedButton
+        Left = 162
+        Top = 23
+        Width = 41
+        Height = 21
+        Caption = 'Move'
+        OnClick = btnIndexMoveClick
+      end
+      object btnThetaMove: TSpeedButton
+        Left = 162
+        Top = 43
+        Width = 41
+        Height = 21
+        Caption = 'Move'
+        OnClick = btnThetaMoveClick
+      end
+      object btnIndexPosSet: TSpeedButton
+        Left = 203
+        Top = 23
+        Width = 41
+        Height = 21
+        Caption = 'Set'
+        OnClick = btnIndexPosSetClick
+      end
+      object btnThetaSet: TSpeedButton
+        Left = 203
+        Top = 43
+        Width = 41
+        Height = 21
+        Caption = 'Set'
+        OnClick = btnThetaSetClick
+      end
+      object btnLiftMove: TSpeedButton
+        Left = 162
+        Top = 64
+        Width = 41
+        Height = 21
+        Caption = 'Move'
+        OnClick = btnLiftMoveClick
+      end
+      object btnLiftSet: TSpeedButton
+        Left = 203
+        Top = 64
+        Width = 41
+        Height = 21
+        Caption = 'Set'
+        OnClick = btnLiftSetClick
+      end
+      object pnlNameIndex: TPanel
+        Left = 33
+        Top = 24
+        Width = 61
+        Height = 20
+        Caption = 'Index'
+        Color = 14520184
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWhite
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentBackground = False
+        ParentFont = False
+        TabOrder = 0
+      end
+      object pnlNameTheta: TPanel
+        Left = 33
+        Top = 44
+        Width = 61
+        Height = 20
+        Caption = 'Theta'
+        Color = 14520184
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWhite
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentBackground = False
+        ParentFont = False
+        TabOrder = 1
+      end
+      object edtThetaNewPos: TEdit
+        Left = 96
+        Top = 45
+        Width = 64
+        Height = 19
+        BevelInner = bvNone
+        BevelOuter = bvNone
+        BorderStyle = bsNone
+        Color = clSilver
+        ImeName = 'Microsoft IME 2003'
+        TabOrder = 2
+        Text = '0'
+      end
+      object edtIndexNewPos: TEdit
+        Left = 96
+        Top = 24
+        Width = 64
+        Height = 19
+        BevelInner = bvNone
+        BevelOuter = bvNone
+        BorderStyle = bsNone
+        Color = clSilver
+        ImeName = 'Microsoft IME 2003'
+        TabOrder = 3
+        Text = '0'
+      end
+      object pnlNameLift: TPanel
+        Left = 33
+        Top = 65
+        Width = 61
+        Height = 20
+        Caption = 'Lift Pin'
+        Color = 14520184
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWhite
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentBackground = False
+        ParentFont = False
+        TabOrder = 4
+      end
+      object edtLiftNewPos: TEdit
+        Left = 96
+        Top = 66
+        Width = 64
+        Height = 19
+        BevelInner = bvNone
+        BevelOuter = bvNone
+        BorderStyle = bsNone
+        Color = clSilver
+        ImeName = 'Microsoft IME 2003'
+        TabOrder = 5
+        Text = '0'
+      end
+    end
+    object TabSheet2: TTabSheet
+      Caption = 'Relative Move'
+      ImageIndex = 1
+      ExplicitLeft = 0
+      ExplicitTop = 0
+      ExplicitWidth = 0
+      ExplicitHeight = 0
+      object btnIndexRelativeMove: TSpeedButton
+        Left = 170
+        Top = 24
+        Width = 51
+        Height = 21
+        Caption = 'Move'
+        OnClick = btnIndexRelativeMoveClick
+      end
+      object sbtnThetaRMove: TSpeedButton
+        Left = 170
+        Top = 45
+        Width = 51
+        Height = 21
+        Caption = 'Move'
+        OnClick = sbtnThetaRMoveClick
+      end
+      object sbtnLiftRMove: TSpeedButton
+        Left = 170
+        Top = 66
+        Width = 51
+        Height = 21
+        Caption = 'Move'
+        OnClick = sbtnLiftRMoveClick
+      end
+      object pnlName2Index: TPanel
+        Left = 34
+        Top = 25
+        Width = 70
+        Height = 20
+        Caption = 'Index'
+        Color = 14520184
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWhite
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentBackground = False
+        ParentFont = False
+        TabOrder = 0
+      end
+      object pnlName2Theta: TPanel
+        Left = 34
+        Top = 45
+        Width = 70
+        Height = 20
+        Caption = 'Theta'
+        Color = 14520184
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWhite
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentBackground = False
+        ParentFont = False
+        TabOrder = 1
+      end
+      object edtThetaRelativeMove: TEdit
+        Left = 106
+        Top = 46
+        Width = 62
+        Height = 19
+        BevelInner = bvNone
+        BevelOuter = bvNone
+        BorderStyle = bsNone
+        Color = clSilver
+        ImeName = 'Microsoft IME 2003'
+        TabOrder = 2
+        Text = '0'
+      end
+      object edtIndexRelativeMove: TEdit
+        Left = 106
+        Top = 25
+        Width = 62
+        Height = 19
+        BevelInner = bvNone
+        BevelOuter = bvNone
+        BorderStyle = bsNone
+        Color = clSilver
+        ImeName = 'Microsoft IME 2003'
+        TabOrder = 3
+        Text = '0'
+      end
+      object pnlName2Lift: TPanel
+        Left = 34
+        Top = 66
+        Width = 70
+        Height = 20
+        Caption = 'Lift'
+        Color = 14520184
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWhite
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentBackground = False
+        ParentFont = False
+        TabOrder = 4
+      end
+      object edtLiftRelativeMove: TEdit
+        Left = 106
+        Top = 67
+        Width = 62
+        Height = 19
+        BevelInner = bvNone
+        BevelOuter = bvNone
+        BorderStyle = bsNone
+        Color = clSilver
+        ImeName = 'Microsoft IME 2003'
+        TabOrder = 5
+        Text = '0'
+      end
+    end
+  end
+  object Panel11: TPanel
+    Left = 3
+    Top = 272
+    Width = 305
+    Height = 141
+    TabOrder = 4
+    object btnLiftBrake: TSpeedButton
+      Left = 102
+      Top = 52
+      Width = 28
+      Height = 22
+      Caption = 'B'
+      OnClick = btnLiftBrakeClick
+    end
+    object shpLiftEnable: TShape
+      Left = 108
+      Top = 33
+      Width = 13
+      Height = 23
+      Shape = stCircle
+    end
+    object sbtn_LiftHomeMove: TSpeedButton
+      Left = 0
+      Top = 22
+      Width = 55
+      Height = 22
+      Caption = 'HOME'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlue
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      OnClick = sbtn_LiftHomeMoveClick
+    end
+    object sbtn_LiftUpMove: TSpeedButton
+      Left = 0
+      Top = 44
+      Width = 55
+      Height = 22
+      Caption = 'UP'
+      OnClick = sbtn_LiftUpMoveClick
+    end
+    object sbtn_LiftDownMove: TSpeedButton
+      Left = 0
+      Top = 66
+      Width = 55
+      Height = 22
+      Caption = 'DOWN'
+      OnClick = sbtn_LiftDownMoveClick
+    end
+    object sbtn_LiftStop: TSpeedButton
+      Left = 0
+      Top = 89
+      Width = 55
+      Height = 26
+      Caption = 'STOP'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clRed
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      OnClick = sbtn_LiftStopClick
+    end
+    object btnLiftPos: TSpeedButton
+      Left = 265
+      Top = 34
+      Width = 35
+      Height = 35
+      Glyph.Data = {
+        36090000424D3609000000000000360000002800000018000000180000000100
+        20000000000000090000C40E0000C40E00000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00000000000000000000000000FF000000FF0D0D0DFF0C0C0CFF0A0A0AFF1515
+        15FF151515FF151515FF151515FF151515FF151515FF151515FF0A0A0AFF0A0A
+        0AFF0A0A0AFF0D0D0DFF000000FF000000FF0000000000000000000000000000
+        000000000000000000FF0C0C0CFF0D0D0DFF111111FF141414FF161616FF1818
+        18FF1B1B1BFF1B1B1BFF1B1B1BFF1B1B1BFF1B1B1BFF181818FF161616FF1616
+        16FF111111FF0E0E0EFF0C0C0CFF0A0A0AFF000000FF00000000000000000000
+        000000000000000000FF0C0C0CFF101010FF161616FF1B1B1BFF1E1E1EFF2121
+        21FF232323FF242424FF252525FF252525FF242424FF222222FF1F1F1FFF1C1C
+        1CFF181818FF141414FF0E0E0EFF0A0A0AFF000000FF00000000000000000000
+        000000000000000000FF985454FF9A5A5AFF945A5AFF935D5DFF956161FF9764
+        64FF9A6767FF9C6969FF9D6B6BFF9C6969FF9A6868FF986565FF956161FF915D
+        5DFF905959FF764848FF101010FF090909FF000000FF00000000000000000000
+        000000000000000000FF955252FFA56363FFA96868FFAD6D6DFFB17171FFB475
+        75FFB67777FFB87A7AFFB97B7BFFB97A7AFFB67878FFB47575FFB17272FFAD6D
+        6DFFA96868FF684040FF0F0F0FFF070707FF000000FF00000000000000000000
+        00000000000000000000000000FFA15E5EFFA96666FFAD6B6BFFB17070FFB473
+        73FFB77777FFB87979FFB97A7AFFB97A7AFFB77777FFB47474FFB17070FFAD6B
+        6BFF9F6060FF1D1717FF0C0C0CFF000000FF0000000000000000000000000000
+        00000000000000000000000000FF985454FFA86464FFAC6969FFB06E6EFFB371
+        71FFB67575FFB87676FFB97878FFB87676FFB67575FFB37272FFB06E6EFFAD6A
+        6AFF724646FF0F0F0FFF0B0B0BFF000000FF0000000000000000000000000000
+        00000000000000000000000000003A2323FFA35E5EFFAB6767FFAF6A6AFFB26E
+        6EFFB47171FFB67373FFB77474FFB67373FFB47171FFB26E6EFFAF6A6AFFA461
+        61FF251C1CFF0C0C0CFF000000FF000000FF0000000000000000000000000000
+        0000000000000000000000000000000000FF9C5555FFA96363FFAC6666FFAF69
+        69FFB16C6CFFB36D6DFFB46E6EFFB36D6DFFB16C6CFFAF6969FFAC6666FF7947
+        47FF0C0C0CFF0A0A0AFF000000FF000000000000000000000000000000000000
+        000000000000000000000000000000000000522C2CFFA76262FFAD6969FFB06C
+        6CFFB36F6FFFB37070FFB47070FFB37070FFB36F6FFFB06C6CFFA96666FF2F22
+        22FF0A0A0AFF000000FF000000FF000000000000000000000000000000000000
+        000000000000000000000000000000000000000000FF9B5353FFAC6969FFB271
+        71FFB37373FFB57474FFB57474FFB57474FFB37373FFB27171FF865353FF0C0C
+        0CFF040404FF000000FF00000000000000000000000000000000000000000000
+        000000000000000000000000000000000000000000FF683535FFA56262FFB376
+        76FFB67878FFB67878FFB77979FFB67878FFB67878FFB17474FF3B2727FF0707
+        07FF000000FF000000FF00000000000000000000000000000000000000000000
+        00000000000000000000000000000000000000000000000000FF9D5555FFB376
+        76FFB77E7EFFB87E7EFFB97F7FFFB87E7EFFB77E7EFF956464FF0D0D0DFF0000
+        00FF000000FF0000000000000000000000000000000000000000000000000000
+        00000000000000000000000000000000000000000000000000FF713838FFAA6A
+        6AFFBA8484FFBB8686FFBC8686FFBB8686FFB98383FF4A3434FF070707FF0000
+        00FF000000FF0000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000FF9D56
+        56FFBA8686FFBF8E8EFFBF8E8EFFBF8E8EFFA07070FF0F0F0FFF000000FF0000
+        00FF000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000FF7F3F
+        3FFFB27B7BFFC39898FFC39898FFC09292FF583C3CFF060606FF000000FF0000
+        00FF000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00FF9C5757FFC8A1A1FFC8A1A1FFA37070FF0D0D0DFF000000FF000000FF0000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00FF894444FFB88787FFBD9090FF663838FF020202FF000000FF000000FF0000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000FF964B4BFF924949FF0D0606FF000000FF000000FF000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000FF000000FF000000FF000000FF000000FF000000FF000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000}
+      OnMouseDown = btnLiftPosMouseDown
+      OnMouseUp = btnLiftPosMouseUp
+    end
+    object sbtnLiftSpeedSet: TSpeedButton
+      Left = 265
+      Top = 68
+      Width = 35
+      Height = 35
+      Caption = 'L'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlue
+      Font.Height = -19
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      OnClick = sbtnLiftSpeedSetClick
+    end
+    object btnLiftNeg: TSpeedButton
+      Left = 265
+      Top = 102
+      Width = 35
+      Height = 35
+      Glyph.Data = {
+        36090000424D3609000000000000360000002800000018000000180000000100
+        20000000000000090000C40E0000C40E00000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000FF000000FF000000FF000000FF000000FF000000FF000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000FF070707FF080808FF080808FF070707FF000000FF000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00FF070707FF0A0A0AFF0D0D0DFF0E0E0EFF090909FF000000FF000000FF0000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00FF160F0FFF8D5151FF7C4949FF101010FF0E0E0EFF090909FF000000FF0000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000FF0707
+        07FF754141FFA15E5EFFA15E5EFF3B2626FF101010FF0A0A0AFF000000FF0000
+        00FF000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000FF0808
+        08FF965555FFA25E5EFFA35F5FFF7E4A4AFF111111FF0C0C0CFF040404FF0000
+        00FF000000000000000000000000000000000000000000000000000000000000
+        00000000000000000000000000000000000000000000000000FF000000FF6D3B
+        3BFFA35D5DFFA45E5EFFA55F5FFFA55F5FFF2D1F1FFF0D0D0DFF080808FF0000
+        00FF000000FF0000000000000000000000000000000000000000000000000000
+        00000000000000000000000000000000000000000000000000FF040404FF9451
+        51FFA45C5CFFA55D5DFFA75F5FFFA75F5FFF764545FF0C0C0CFF090909FF0505
+        05FF000000FF0000000000000000000000000000000000000000000000000000
+        000000000000000000000000000000000000000000FF000000FF5B3131FFA359
+        59FFA55C5CFFA75D5DFFA75E5EFFA75E5EFFA05959FF1F1515FF080808FF0505
+        05FF000000FF000000FF00000000000000000000000000000000000000000000
+        000000000000000000000000000000000000000000FF000000FF914D4DFFA55B
+        5BFFAA6161FFAB6464FFAD6666FFAC6565FFAA6161FF6E4040FF090909FF0303
+        03FF000000FF000000FF00000000000000000000000000000000000000000000
+        0000000000000000000000000000000000FF000000FF4E2828FFA55E5EFFAF6A
+        6AFFB06C6CFFB26D6DFFB26E6EFFB26D6DFFB16D6DFFA76666FF201A1AFF0808
+        08FF030303FF000000FF00000000000000000000000000000000000000000000
+        0000000000000000000000000000000000FF000000FF8D4B4BFFAE6C6CFFB373
+        73FFB67575FFB77575FFB77575FFB77575FFB67575FFB47373FF704A4AFF0F0F
+        0FFF040404FF000000FF000000FF000000000000000000000000000000000000
+        00000000000000000000000000FF000000FF3C1D1DFFA56161FFB67A7AFFB97D
+        7DFFBB7E7EFFBC7F7FFFBC7F7FFFBC7F7FFFBB7E7EFFBA7D7DFFAB7272FF201E
+        1EFF0A0A0AFF000000FF000000FF000000000000000000000000000000000000
+        00000000000000000000000000FF000000FF874646FFB67B7BFFBD8585FFBF86
+        86FFBF8787FFC18787FFC18888FFC18888FFBF8787FFBF8686FFBC8484FF7252
+        52FF151515FF040404FF000000FF000000FF0000000000000000000000000000
+        00000000000000000000000000FF2E1616FFA66666FFC08D8DFFC18F8FFFC38F
+        8FFFC49090FFC59090FFC59090FFC59090FFC49090FFC38F8FFFC18F8FFFAE7E
+        7EFF272525FF0C0C0CFF000000FF000000FF0000000000000000000000000000
+        000000000000000000FF000000FF804343FFBF8E8EFFC69898FFC79999FFC899
+        99FFC99A9AFFCA9B9BFFCA9B9BFFCA9B9BFFC99A9AFFC89999FFC79999FFC495
+        95FF6D5454FF141414FF020202FF000000FF000000FF00000000000000000000
+        000000000000000000FF231111FFA96D6DFFCAA2A2FFCBA2A2FFCCA3A3FFCDA3
+        A3FFCDA3A3FFCEA4A4FFCEA4A4FFCEA4A4FFCDA3A3FFCDA3A3FFCCA3A3FFCBA2
+        A2FFAD7F7FFF171717FF030303FF000000FF000000FF00000000000000000000
+        000000000000000000FF8D4646FFB47E7EFFC39797FFC59999FFC79A9AFFC79A
+        9AFFC89B9BFFC99B9BFFC99B9BFFC99B9BFFC89B9BFFC79A9AFFC79A9AFFC699
+        99FFBB8989FF5A3535FF020202FF000000FF000000FF00000000000000000000
+        000000000000000000FF994C4CFF964A4AFF944A4AFF954C4CFF964D4DFF964D
+        4DFF974D4DFF984D4DFF984D4DFF984D4DFF974D4DFF964D4DFF964D4DFF954C
+        4CFF944B4BFF834242FF000000FF000000FF000000FF00000000000000000000
+        00000000000000000000000000FF000000FF000000FF000000FF000000FF0000
+        00FF000000FF000000FF000000FF000000FF000000FF000000FF000000FF0000
+        00FF000000FF000000FF000000FF000000FF0000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000}
+      OnMouseDown = btnLiftNegMouseDown
+      OnMouseUp = btnLiftNegMouseUp
+    end
+    object edtLiftPosition1: TEdit
+      Left = 134
+      Top = 85
+      Width = 61
+      Height = 19
+      BevelInner = bvNone
+      BevelOuter = bvNone
+      BorderStyle = bsNone
+      Color = clSilver
+      ImeName = 'Microsoft IME 2003'
+      ReadOnly = True
+      TabOrder = 0
+      Text = '0'
+    end
+    object pnllLiftLPos: TPanel
+      Left = 61
+      Top = 85
+      Width = 70
+      Height = 20
+      Caption = 'L Position'
+      Color = 14520184
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWhite
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 1
+    end
+    object pnlLiftPositive1: TPanel
+      Left = 11
+      Top = 7
+      Width = 14
+      Height = 8
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 2
+    end
+    object pnlLiftNegative1: TPanel
+      Left = 11
+      Top = 120
+      Width = 14
+      Height = 8
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 3
+    end
+    object pnlName2: TPanel
+      Left = 62
+      Top = 7
+      Width = 203
+      Height = 25
+      Caption = 'LIFT PIN'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clFuchsia
+      Font.Height = -16
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 4
+    end
+    object edtLiftPosition2: TEdit
+      Left = 198
+      Top = 85
+      Width = 61
+      Height = 19
+      BevelInner = bvNone
+      BevelOuter = bvNone
+      BorderStyle = bsNone
+      Color = clSilver
+      ImeName = 'Microsoft IME 2003'
+      ReadOnly = True
+      TabOrder = 5
+      Text = '0'
+    end
+    object pnlLiftPositive2: TPanel
+      Left = 27
+      Top = 7
+      Width = 14
+      Height = 8
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 6
+    end
+    object pnlLiftNegative2: TPanel
+      Left = 27
+      Top = 120
+      Width = 14
+      Height = 8
+      BevelOuter = bvNone
+      Color = clRed
+      ParentBackground = False
+      TabOrder = 7
+    end
+    object edtLiftPositionEP1: TEdit
+      Left = 134
+      Top = 107
+      Width = 61
+      Height = 19
+      BevelInner = bvNone
+      BevelOuter = bvNone
+      BorderStyle = bsNone
+      Color = clSilver
+      ImeName = 'Microsoft IME 2003'
+      ReadOnly = True
+      TabOrder = 8
+      Text = '0'
+      Visible = False
+    end
+    object edtLiftPositionEP2: TEdit
+      Left = 198
+      Top = 107
+      Width = 61
+      Height = 19
+      BevelInner = bvNone
+      BevelOuter = bvNone
+      BorderStyle = bsNone
+      Color = clSilver
+      ImeName = 'Microsoft IME 2003'
+      ReadOnly = True
+      TabOrder = 9
+      Text = '0'
+      Visible = False
+    end
+    object pnllLiftEPos: TPanel
+      Left = 61
+      Top = 106
+      Width = 70
+      Height = 20
+      Caption = 'E Position'
+      Color = 14520184
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWhite
+      Font.Height = -11
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentFont = False
+      TabOrder = 10
+      Visible = False
+    end
+    object sldLift: TTrackBar
+      Left = 250
+      Top = 34
+      Width = 16
+      Height = 103
+      Ctl3D = True
+      Max = 1000
+      Min = 1
+      Orientation = trVertical
+      ParentCtl3D = False
+      PageSize = 1
+      Frequency = 10
+      Position = 1
+      PositionToolTip = ptBottom
+      SelStart = 1
+      TabOrder = 11
+      ThumbLength = 10
+      TickMarks = tmTopLeft
+      TickStyle = tsNone
+      Visible = False
+    end
+  end
+  object tmrView: TTimer
+    Enabled = False
+    Interval = 200
+    OnTimer = tmrViewTimer
+    Left = 230
+    Top = 40
+  end
+end
